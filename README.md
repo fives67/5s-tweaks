@@ -4,7 +4,7 @@ Windows tuner for gaming PCs. Debloat, network tweaks, RAM cleanup, CPU parking.
 
 ## Download
 
-**[Latest release](releases/latest)**
+**[Latest release]([releases/latest](https://github.com/fives67/5s-tweaks/releases))**
 
 | File | What it's for |
 |------|----------------|
