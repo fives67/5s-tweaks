@@ -1,0 +1,65 @@
+{
+  "title": "HP BIOS Master — Omen · Pavilion · Victus · EliteDesk",
+  "enterKeys": [
+    "Power on → tap ESC repeatedly until Startup Menu appears",
+    "Press F10 for BIOS Setup (most HP laptops/desktops)",
+    "Some Omen: ESC → F10, or ESC → BIOS Setup",
+    "If F10 fails: try F2 or ESC → System Configuration → BIOS Setup"
+  ],
+  "omen": {
+    "label": "HP OMEN / Victus gaming",
+    "steps": [
+      "Startup Menu (ESC) → F10 BIOS Setup",
+      "Advanced → Boot Options → Fast Boot = Disabled (first time tuning, then you may enable)",
+      "Advanced → Boot Options → Secure Boot = On (leave on for Windows 11)",
+      "Configuration → Fan Always On = Disabled (quieter idle when not gaming)",
+      "Configuration → Battery Health Manager = Let HP manage OR Maximize battery health when on battery",
+      "Advanced → System Options → Virtualization = Enabled (only if you use VMs; disable if not)",
+      "Advanced → Built-in Device Options → LAN/WLAN = Enabled",
+      "Advanced → Power Management → Hybrid Graphics = Discrete Graphics only / dGPU only (CRITICAL for FPS — kills iGPU duplicate drivers)",
+      "Advanced → Power Management → Maximum Performance on AC (Omen: Performance mode)",
+      "Advanced → Memory → XMP / Memory Profile = Enabled / Profile 1 (if your RAM supports XMP — huge FPS gain)",
+      "Advanced → PCI → Above 4G Decoding = Enabled",
+      "Advanced → PCI → Re-Size BAR Support = Enabled (RTX 30/40, RX 6000+)",
+      "Advanced → CPU Configuration → Intel Speed Shift = Enabled · Turbo = Enabled",
+      "Security → Secure Boot Configuration → leave default unless dual-booting Linux",
+      "F10 Save and Exit → wait for full reboot"
+    ]
+  },
+  "pavilion": {
+    "label": "HP Pavilion / Envy consumer",
+    "steps": [
+      "ESC → F10 → BIOS Setup",
+      "Configuration → Boot Options → Legacy Support = Disabled (UEFI only)",
+      "Configuration → Boot Options → USB Boot = Disabled unless you need install media",
+      "Advanced → System Options → Fan Always On = Disabled",
+      "Advanced → Built-in Device Options → LAN = Enabled",
+      "If XMP shown: Advanced → Memory → XMP Profile 1 = Enabled",
+      "If hybrid graphics option exists: Discrete / NVIDIA only when gaming on charger",
+      "F10 Save and Exit"
+    ]
+  },
+  "desktop": {
+    "label": "HP EliteDesk / ProDesk / Pavilion Desktop",
+    "steps": [
+      "F10 at HP logo (or ESC then F10)",
+      "Advanced → Boot Options → Fast Boot = Enabled after tuning",
+      "Advanced → Memory → XMP = Profile 1",
+      "Advanced → PCI → Above 4G + Re-Size BAR = Enabled for discrete GPU",
+      "Power → Hardware Power Management → Runtime Power Management = Disabled for lowest latency",
+      "F10 Save and Exit"
+    ]
+  },
+  "doNot": [
+    "Do NOT flash BIOS from random websites — only support.hp.com for your exact model",
+    "Do NOT disable Secure Boot on Win11 unless you know why",
+    "Do NOT set unknown CPU voltage offsets on Pavilion — use Windows 5s FULL OPTI first",
+    "Do NOT enable Overclocking menus on laptops without adequate cooling"
+  ],
+  "afterBios": [
+    "Boot Windows → Run 5s as Administrator",
+    "LOAD TRANSCEND v9 → APPLY → Later — keep tweaks",
+    "Full shutdown 30 seconds → power on",
+    "Task Manager → aim under 50 processes idle"
+  ]
+}

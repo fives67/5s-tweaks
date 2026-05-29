@@ -1,0 +1,78 @@
+{
+  "tweaks": [
+    {
+      "id": "process-ultra-55-pack",
+      "name": "Ultra 55 — lowest processes",
+      "plainEnglish": "Strongest trim: nuclear idle + extra services + startup kill + svchost grouping. Power users often hit 55–70 after reboot with Brave. Reboot required.",
+      "description": "Targets minimal idle process count without breaking Windows core.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "impact": ["RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "ProcessHunter": true, "MinimalWindows": true }
+    },
+    {
+      "id": "services-ultra-trim-pack",
+      "name": "Disable unneeded services (ultra)",
+      "plainEnglish": "Stops dozens of optional Windows services (search, print spooler, telemetry, Xbox, etc.). Printing/search may break until re-enabled.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "impact": ["RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "MaxDebloat": true }
+    },
+    {
+      "id": "windows-update-lock-pack",
+      "name": "Lock Windows Update (gaming)",
+      "plainEnglish": "Pauses automatic updates so tweaks stay applied. Security updates won't install until you revert. Use only if you manually update monthly.",
+      "description": "Disables WU services + sets notify-only policy. Reversible from 5s backups.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "impact": [],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "windows-update-unlock-pack",
+      "name": "Restore Windows Update",
+      "plainEnglish": "Re-enables Windows Update services and automatic policy from backup.",
+      "category": "System",
+      "risk": "Safe",
+      "requiresReboot": true,
+      "impact": [],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "master-full-control-pack",
+      "name": "MASTER — full control",
+      "plainEnglish": "Everything: Ultra 55 processes, Windows trim, Brave prep, FiveM quiet-insane, update lock. Reboot twice recommended.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "impact": ["RAM", "CPU", "FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Insane": true, "MinimalWindows": true }
+    },
+    {
+      "id": "bios-guide-launch",
+      "name": "BIOS OC guide (read)",
+      "plainEnglish": "Opens your personalized DRAM / PBO / voltage guide — manual steps only.",
+      "category": "BIOS",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": [],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

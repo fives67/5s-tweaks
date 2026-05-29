@@ -1,0 +1,68 @@
+{
+  "tweaks": [
+    {
+      "id": "discord-optimize-pack",
+      "name": "Discord — lighter & faster",
+      "plainEnglish": "Turns off Discord GPU hogging, clears junk cache, stops Discord from opening at boot. Discord still works when you open it.",
+      "description": "Hardware acceleration off, cache clear, startup removed. Restart Discord after apply.",
+      "category": "Apps",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "process-extreme-idle-pack",
+      "name": "Lowest safe process count",
+      "plainEnglish": "Turns off extra Windows services you don't need at idle, removes startup clutter, groups svchost after reboot. Cannot go to 50 without breaking Windows — targets ~70–85.",
+      "description": "MEGA process pack + optional services + startup trim + search indexer off (desktop). REBOOT required.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "impact": ["RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "ProcessHunter": true }
+    },
+    {
+      "id": "startup-trim-pack",
+      "name": "Startup cleanup",
+      "plainEnglish": "Stops apps from auto-starting (Discord, Spotify, Epic, etc.). You open them yourself when needed — fewer background processes.",
+      "category": "System",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "browser-recommendation-pack",
+      "name": "Browser tip (read-only)",
+      "plainEnglish": "Logs the best browser choice for your PC — no system changes.",
+      "description": "Recommends browser for low RAM vs speed on your hardware.",
+      "category": "Tips",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": [],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "laptop-cool-and-quiet-plus",
+      "name": "Laptop — extra quiet fans",
+      "plainEnglish": "Uses balanced power and softer CPU limits so fans spin slower. Best when not gaming. Plug in + FiveM for games.",
+      "description": "Quiet pack + startup trim + background apps off.",
+      "category": "Power",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["CPU"],
+      "desktop": false,
+      "laptop": true,
+      "profiles": { "LaptopQuiet": true }
+    }
+  ]
+}

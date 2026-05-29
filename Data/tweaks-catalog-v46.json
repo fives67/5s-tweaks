@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-null-process-trim-pack",
+      "name": "5s NULL process trim",
+      "plainEnglish": "Kills extra phone/Xbox/Edge-update/widget processes and disables related feeds — use with APEX for lowest count.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "MaxDebloat": true, "MinimalWindows": true }
+    },
+    {
+      "id": "5s-laptop-desktop-max-pack",
+      "name": "5s Laptop DESKTOP MAX",
+      "plainEnglish": "Laptop runs like a plugged-in desktop: 100% CPU on AC, unpark, network zero-latency, silent fans on battery.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": false,
+      "laptop": true,
+      "profiles": { "LaptopPerformance": true, "Insane": true }
+    }
+  ]
+}

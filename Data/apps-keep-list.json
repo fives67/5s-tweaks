@@ -1,0 +1,54 @@
+{
+  "description": "Protected from kill/uninstall. Office/Outlook/Edge/Copilot are NOT protected — removed by design.",
+  "protectDesktopFolders": true,
+  "protectDesktopFiles": true,
+  "processNames": [
+    "Discord", "DiscordCanary", "DiscordPTB",
+    "Cursor", "Code",
+    "brave", "BraveBrowser",
+    "SnippingTool", "ScreenClippingHost",
+    "5sTweaks", "5s-engine",
+    "FiveM", "FiveM_b", "FiveM_GTAProcess", "CitizenFX", "CitizenFX_SubProcess",
+    "GTA5", "GTAV", "PlayGTAV", "Launcher", "Rockstar", "SocialClub",
+    "Steam", "steam", "steamservice", "SteamService", "steamwebhelper",
+    "gameoverlayui", "GameOverlayUI",
+    "EpicGamesLauncher", "EpicWebHelper",
+    "ChatGPT", "Claude", "Perplexity", "Ollama", "LM Studio", "Gemini",
+    "OpenAI", "Anthropic",
+    "NVIDIA", "nvcontainer", "nvsphelper", "nvidia", "GeForce",
+    "AMD", "Radeon", "ati",
+    "obs64", "obs32", "Streamlabs", "Voicemeeter",
+    "Spotify", "Parsec", "Moonlight",
+    "Riot", "League", "Valorant", "Fortnite", "cs2", "dota2"
+  ],
+  "startupRunKeys": [
+    "Discord", "DiscordCanary", "DiscordPTB",
+    "BraveSoftware", "Cursor", "electron",
+    "Steam", "EpicGames", "Rockstar", "GTA", "FiveM"
+  ],
+  "packagePatterns": [
+    "*Discord*", "*Cursor*", "*Brave*", "*Steam*", "*Rockstar*",
+    "*GTA*", "*FiveM*", "*CitizenFX*", "*EpicGames*",
+    "*NVIDIA*", "*GeForce*", "*AMD*", "*Radeon*", "*Intel*",
+    "*OpenAI*", "*ChatGPT*", "*Claude*", "*Ollama*",
+    "*Python*", "*Node*", "*Java*", "*Riot*", "*Valorant*", "*Fortnite*"
+  ],
+  "neverUninstallPatterns": [
+    "*Discord*", "*Cursor*", "*Brave*", "*Steam*", "*Rockstar*", "*GTA*",
+    "*FiveM*", "*CitizenFX*", "*EpicGames*",
+    "*NVIDIA*", "*GeForce*", "*AMD*", "*Radeon*", "*Intel*", "*Realtek*",
+    "*OpenAI*", "*ChatGPT*", "*Claude*", "*Ollama*", "*Perplexity*",
+    "*Python*", "*Visual C++*", "*DirectX*", "*.NET*",
+    "*Driver*", "*Logitech*", "*Razer*", "*Corsair*",
+    "*OBS*", "*Stream*", "*Voice*"
+  ],
+  "forceRemovePatterns": [
+    "*Xbox*", "*GamingApp*", "Microsoft.GamingApp",
+    "Microsoft.Copilot", "Microsoft.MicrosoftCopilot", "Microsoft.Windows.Ai.*",
+    "Microsoft.Paint", "Microsoft.MSPaint",
+    "Microsoft.YourPhone", "MicrosoftTeams", "MSTeams",
+    "Microsoft.MicrosoftEdge*", "Microsoft.Edge.*",
+    "Microsoft.Office*", "Microsoft.Outlook*", "Microsoft.MicrosoftOfficeHub",
+    "Microsoft.WindowsStore", "Microsoft.GetHelp", "Microsoft.Widgets"
+  ]
+}

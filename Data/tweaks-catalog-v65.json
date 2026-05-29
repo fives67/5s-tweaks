@@ -1,0 +1,24 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v15 GUARDIAN",
+      "plainEnglish": "Peak opti + Outlook protected + YOUR brightness & monitor layout saved. OMEGA native, Sentinel 3m, Daily Renew 3x/day. Display restore at every logon.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-display-preserve-pack",
+      "name": "Display + brightness preserve",
+      "plainEnglish": "Backs up monitor positions and YOUR brightness %. Restores after apply and 45s after logon. Enables slider only — never forces a brightness level.",
+      "category": "Display",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

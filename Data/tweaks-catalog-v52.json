@@ -1,0 +1,15 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-fivem-god-pack",
+      "name": "5s FiveM GOD",
+      "plainEnglish": "Max smoothness + low CPU/RAM while playing. Session guard every 2 min boosts FiveM and trims background. GOD graphics tier.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    }
+  ]
+}

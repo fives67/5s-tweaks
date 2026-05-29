@@ -1,0 +1,52 @@
+{
+
+  "tweaks": [
+
+    {
+
+      "id": "5s-transcend-pack",
+
+      "name": "5s TRANSCEND v7",
+
+      "plainEnglish": "OMEGA engine: SINGULARITY + WinPerf NEXUS + Gatekeeper + FiveM safe + network ZERO-PING + 5× auto-heal + INTEL kill. Skips tweaks that hurt FPS, ms, or processes.",
+
+      "category": "Performance",
+
+      "risk": "Moderate",
+
+      "requiresReboot": true,
+
+      "desktop": true,
+
+      "laptop": true,
+
+      "profiles": { "Competitive": true, "Insane": true }
+
+    },
+
+    {
+
+      "id": "5s-gatekeeper-opti-pack",
+
+      "name": "5s Gatekeeper OPTI",
+
+      "plainEnglish": "High-impact safe stack: startup trim, MMCSS games, memory tuning, delivery optimization off — no FPS harm.",
+
+      "category": "Performance",
+
+      "risk": "Safe",
+
+      "requiresReboot": false,
+
+      "desktop": true,
+
+      "laptop": true,
+
+      "profiles": { "Competitive": true }
+
+    }
+
+  ]
+
+}
+

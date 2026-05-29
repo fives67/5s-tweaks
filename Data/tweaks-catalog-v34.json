@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-elite-42-pack",
+      "name": "5s Process ELITE 42",
+      "plainEnglish": "Lowest safe process count: ELITE 55 + ultra services + SvcHost OMEGA. Target ~42-65 idle after reboot.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-svchost-omega-pack",
+      "name": "5s SvcHost OMEGA merge",
+      "plainEnglish": "Strongest svchost grouping — use with ELITE 42 and reboot.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

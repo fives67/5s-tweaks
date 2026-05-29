@@ -1,0 +1,37 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-ghost-process-kill-pack",
+      "name": "5s Ghost process hunter",
+      "plainEnglish": "Kills deleted-app orphans, Defender leftovers, and bloat by name/path — real Stop-Process, not fake logs.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-defender-off-max-pack",
+      "name": "5s Defender OFF MAX",
+      "plainEnglish": "Disables Windows Defender services + real-time + kills MsMpEng (Tamper Protection off first).",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-non-essential-kill-pack",
+      "name": "5s Non-essential Windows kill",
+      "plainEnglish": "Disables dozens of services Windows does not need for gaming (Fax, Xbox, DiagTrack, CDP, etc.).",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

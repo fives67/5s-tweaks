@@ -1,0 +1,43 @@
+{
+  "disclaimer": "Manual BIOS changes only. Stop if unsure.",
+  "hiddenPerformance": {
+    "steps": [
+      "Disable C-States only if you need max FPS on desktop and accept higher idle power",
+      "Enable XMP/EXPO first before any CPU overclock",
+      "Resizable BAR + Above 4G Decoding ON for modern NVIDIA/AMD GPUs",
+      "Disable serial/COM and unused onboard audio if you use USB headset",
+      "Set PCIe to Gen4/Gen5 matching your GPU slot (not Auto if unstable)",
+      "AMD: PBO limits Motherboard — start Scalar 1X before Curve Optimizer",
+      "Intel: use XMP Profile 1 only unless you validate Profile 2 with TM5"
+    ]
+  },
+  "vendors": {
+    "AMD": {
+      "title": "AMD Ryzen — simple steps",
+      "steps": [
+        "Ai Tweaker / OC → EXPO or XMP → pick your RAM profile → F10 save",
+        "Optional FPS: Precision Boost Overdrive → Advanced → Limits: Motherboard",
+        "Curve Optimizer: start -10 all cores, test — never skip stability test",
+        "FCH → Spread Spectrum OFF if you have USB audio crackle (test first)"
+      ]
+    },
+    "Intel": {
+      "title": "Intel — simple steps",
+      "steps": [
+        "Enable XMP in memory section",
+        "Turbo: leave ON — fix cooling if you throttle",
+        "Disable C-States only if you need lowest latency and accept heat",
+        "VT-x ON unless you deliberately disabled VBS in Windows"
+      ]
+    },
+    "Generic": {
+      "title": "Any motherboard — baseline",
+      "steps": [
+        "Flash BIOS only from manufacturer support page for your exact model",
+        "Load Optimized Defaults before tuning",
+        "Enable XMP/DOCP",
+        "Fan curve: 30% until 60°C, ramp to 80% by 80°C"
+      ]
+    }
+  }
+}

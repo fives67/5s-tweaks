@@ -1,0 +1,14 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v11 NATIVE FULL",
+      "plainEnglish": "v11: Native C TCP + 10-pass HYPERION, then full harm-filtered catalog, Ethernet OMEGA, HP OEM, Sentinel 24h.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-memory-guard-pack",
+      "name": "Memory guard 65%",
+      "plainEnglish": "Purges standby RAM now and installs a silent background task: when usage goes above 65%, frees cache without touching games.",
+      "category": "Process",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-network-esports-pack",
+      "name": "Network ESPORTS",
+      "plainEnglish": "Full FLAT ZERO + insane TCP/DNS/QoS for games — lowest stable ping your line allows (not fake 0–1 ms).",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true }
+    },
+    {
+      "id": "5s-cpu-park-omega-pack",
+      "name": "CPU park OMEGA",
+      "plainEnglish": "Unparks all cores on AC, disables parking GUIDs, boost + ultimate desktop power — best for gaming.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-memory-flush-v2-pack",
+      "name": "Memory flush v2",
+      "plainEnglish": "Real standby list purge + working set trim — you should see Available RAM go up in Task Manager.",
+      "category": "Process",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

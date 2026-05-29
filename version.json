@@ -1,0 +1,10 @@
+{
+  "displayName": "5s Opti",
+  "version": "10.1.0",
+  "semver": {
+    "major": 10,
+    "minor": 1,
+    "patch": 0,
+    "notes": "v10.1: always-visible tray icon, close-to-tray, RAM flush from tray."
+  }
+}

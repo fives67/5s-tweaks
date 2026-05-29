@@ -1,0 +1,59 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-service-baseline-enforce-pack",
+      "name": "5s Service baseline enforce",
+      "plainEnglish": "Captures services YOU already disabled + applies universal disable list on every PC. Updates boot/logon guard.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-start-menu-annihilator-pack",
+      "name": "5s Start Menu annihilator",
+      "plainEnglish": "Removes XAMPP, WinSCP, OpenVPN, Microsoft/Xbox/Edge shortcuts from ProgramData Start Menu. Keeps Steam/GTA/Brave.",
+      "category": "Apps",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-brave-only-browser-pack",
+      "name": "5s Brave-only browsers",
+      "plainEnglish": "Edge annihilate + uninstall Chrome/Firefox/IE + wipe caches. Brave default.",
+      "category": "Apps",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-camera-off-pack",
+      "name": "5s Camera OFF",
+      "plainEnglish": "Disables camera services, privacy deny, removes Windows Camera app, kills camera processes.",
+      "category": "Privacy",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-deep-clean-max-pack",
+      "name": "5s Deep clean MAX",
+      "plainEnglish": "Logs, temp, prefetch, update cache, empty Start Menu folders — safe paths only.",
+      "category": "Cleanup",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

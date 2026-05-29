@@ -1,0 +1,24 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v10 NATIVE",
+      "plainEnglish": "v10: Native C 5s-engine HYPERION + PowerShell trim + HP OEM + Ethernet OMEGA + harm-filtered full catalog. Lowest processes + ping.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-hp-oem-trim-pack",
+      "name": "HP OEM process trim",
+      "plainEnglish": "HP/Omen/Pavilion only: disables Touchpoint, Omen bloat services, HP telemetry apps — big process drop on HP PCs.",
+      "category": "Processes",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

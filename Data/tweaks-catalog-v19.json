@@ -1,0 +1,66 @@
+{
+  "tweaks": [
+    {
+      "id": "brave-switch-pack",
+      "name": "Switch to Brave (prep)",
+      "plainEnglish": "Opens step-by-step guide, stops Edge from starting in background, opens Default apps so you pick Brave. Install Brave first.",
+      "description": "Prepares Windows for Brave as main browser to cut RAM and processes.",
+      "category": "Apps",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "fivem-laptop-quiet-insane-pack",
+      "name": "FiveM — quiet fans + max FPS (laptop)",
+      "plainEnglish": "Max gaming tweaks WITHOUT core-parking-off (that screams fans). Use charger. 94% turbo cap = cooler + still insane FPS.",
+      "description": "FiveM optimized for laptops: high perf on AC, quiet on battery, no fan-bait parking tweaks.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "windows-features-trim-pack",
+      "name": "Turn off unneeded Windows features",
+      "plainEnglish": "Disables widgets, Copilot bar, extra telemetry, Xbox background, tips, and bloat you don't need for gaming.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "MaxDebloat": true }
+    },
+    {
+      "id": "process-nuclear-idle-pack",
+      "name": "Nuclear idle (250+ → ~70 target)",
+      "plainEnglish": "Strongest safe trim: all process packs, Windows features off, startup nuked, Brave prep. MUST reboot. Cannot promise 60 on every PC.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "impact": ["RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "laptop-daily-quiet-pack",
+      "name": "Laptop daily — quiet & cool",
+      "plainEnglish": "For when NOT gaming: balanced power, soft CPU limits, quiet fans. Use FiveM pack only when playing.",
+      "category": "Power",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["CPU"],
+      "desktop": false,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

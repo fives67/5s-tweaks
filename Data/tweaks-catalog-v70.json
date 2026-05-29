@@ -1,0 +1,54 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v20 INSANE",
+      "plainEnglish": "Ultimate build: Office/Edge/Copilot gone, UNDER 10 quest, max perf, disk & memory tuned.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-under-10-quest-pack",
+      "name": "5s UNDER 10 QUEST",
+      "plainEnglish": "Maximum process reduction: UNDER 50 + elite trims + SvcHost merge. Cold reboot required.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-memory-flush-pack",
+      "name": "5s Memory flush MAX",
+      "plainEnglish": "Clears standby list and trims working sets — instant, no reboot.",
+      "category": "Performance",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-disk-insane-clean-pack",
+      "name": "5s Disk insane clean",
+      "plainEnglish": "Deep temp, cache, logs, recycle bin — faster than opening Disk Cleanup alone.",
+      "category": "Cleanup",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-bloat-ultra-v20-pack",
+      "name": "5s Bloat ultra v20",
+      "plainEnglish": "TRANSCEND-level bloat removal + under-10 process push.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

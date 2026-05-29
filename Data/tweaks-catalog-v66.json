@@ -1,0 +1,24 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v16",
+      "plainEnglish": "Best build: peak opti + Outlook safe + display fix built-in. Fewest processes, daily maintenance.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-display-brightness-fix",
+      "name": "Fix brightness control",
+      "plainEnglish": "Repairs broken slider, Fn keys, and Settings brightness. Does not force a level — you choose any % in 5s or Windows.",
+      "category": "Display",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

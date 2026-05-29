@@ -1,0 +1,48 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-services-restore-pack",
+      "name": "5s Restore services (Updated_Services)",
+      "plainEnglish": "Re-enables SysMain, DNS Client, DiagTrack, PcaSvc, DPS, and Event Log — use if FULL OPTI broke something.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-enable-sysmain-pack",
+      "name": "5s Enable SysMain only",
+      "plainEnglish": "Turns Superfetch back on without re-enabling telemetry — best for slow game re-launches.",
+      "category": "System",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-summer-pc-cleanup-pack",
+      "name": "5s Summer PC cleanup",
+      "plainEnglish": "Temp, prefetch, logs, DNS flush — from SummerHouse PcCleanup packs.",
+      "category": "Cleanup",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-summer-all-regs-pack",
+      "name": "5s Summer — import all .reg files",
+      "plainEnglish": "Imports every SummerHouse .reg beside 5sTweaks.exe (52+ files). Reboot after.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

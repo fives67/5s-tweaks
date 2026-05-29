@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-omniscient-pack",
+      "name": "5s OMNISCIENT process trim",
+      "plainEnglish": "Scans Task Manager–style: marks bloat vs useful, kills safe waste, deep services, SvcHost omega. Best for lowest process count.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    },
+    {
+      "id": "5s-process-intel-audit-pack",
+      "name": "Process INTEL audit only",
+      "plainEnglish": "Reads every running process, writes Config\\process-intel-report.json — no kills. Use before trim.",
+      "category": "Performance",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    }
+  ]
+}

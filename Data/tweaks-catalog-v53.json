@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-apex-tyrant-pack",
+      "name": "5s APEX TYRANT",
+      "plainEnglish": "Beyond Universal MAX: extra task kills, 3-hour SYSTEM enforce loop, double boot guard. Use with FULL OPTI then cold reboot.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    },
+    {
+      "id": "5s-gta-fivem-audio-repair-pack",
+      "name": "GTA / FiveM audio fix",
+      "plainEnglish": "Fix missing gunshots, cars, footsteps, voices. Turns off Windows ducking, resets GTA volumes, restarts audio — does NOT disable Audiosrv.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    }
+  ]
+}

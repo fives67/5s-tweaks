@@ -1,0 +1,10 @@
+[
+  "msedge", "msedgewebview2", "MicrosoftEdge", "MicrosoftEdgeUpdate", "MicrosoftEdgeCP",
+  "identity_helper", "elevation_service", "browser_broker", "pwahelper",
+  "SearchHost", "SearchIndexer", "SearchApp", "SearchProtocolHost", "SearchFilterHost",
+  "WidgetService", "Widgets", "WebExperienceHost", "ShellExperienceHost", "StartMenuExperienceHost",
+  "GameBar", "XboxPcApp", "XboxGameBarWidgets", "Copilot", "PhoneExperienceHost",
+  "OneDrive", "OneDriveStandaloneUpdater", "Teams", "ms-teams", "WinStore.App",
+  "MusNotification", "DeviceCensus", "CompatTelRunner",
+  "OmenCommandCenter", "TouchpointAnalyticsClient", "HPSystemEventUtilityHost"
+]

@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-universal-max-pack",
+      "name": "5s Universal MAX",
+      "plainEnglish": "Any Windows PC → full UNDER 50 + auto-heal + self-verify. 5s checks itself — you never open Task Manager.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-auto-heal-pack",
+      "name": "5s Auto-heal + verify",
+      "plainEnglish": "Re-runs tamper bypass, services, boot enforce until health score 80+. Writes opti-health.json automatically.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

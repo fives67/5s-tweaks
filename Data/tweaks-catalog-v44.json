@@ -1,0 +1,37 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-apex-pack",
+      "name": "5s APEX process trim",
+      "plainEnglish": "Insane low processes: REAL OPTI + deep service audit on YOUR laptop (disables every useless service) + bloat guard at logon. Cold reboot required.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-service-deep-audit-pack",
+      "name": "5s Service deep audit",
+      "plainEnglish": "Scans all services on your PC and hard-disables non-essential ones. Writes Config\\service-deep-audit.json.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-network-laptop-zero-latency-pack",
+      "name": "5s Laptop ZERO-LATENCY network",
+      "plainEnglish": "Wi-Fi auto-detect + max TCP/DNS/MMCSS gaming stack for laptop competitive ping.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": false,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

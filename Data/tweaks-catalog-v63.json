@@ -1,0 +1,24 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v13 DAILY RENEW",
+      "plainEnglish": "v13: Max bloat kill + Edge gone + Daily RENEW (4AM + logon) + Sentinel every 5m forever + junk deep clean.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-daily-renew-pack",
+      "name": "Daily RENEW (like new every day)",
+      "plainEnglish": "Scheduled tasks: every day 4:15 AM + 3 min after logon — kills bloat, cleans junk, trims RAM, blocks Edge.",
+      "category": "Maintenance",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

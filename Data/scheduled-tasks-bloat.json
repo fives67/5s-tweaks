@@ -1,0 +1,36 @@
+{
+  "description": "Non-essential scheduled tasks commonly disabled for gaming PCs. Critical Windows Update / Defender tasks are never touched.",
+  "tasks": [
+    "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+    "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+    "\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+    "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+    "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+    "\\Microsoft\\Windows\\DiskFootprint\\Diagnostics",
+    "\\Microsoft\\Windows\\DiskFootprint\\StorageSenseTempFiles",
+    "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\AnalyzeSystem",
+    "\\Microsoft\\Windows\\Shell\\FamilySafetyMonitor",
+    "\\Microsoft\\Windows\\Shell\\FamilySafetyRefreshTask",
+    "\\Microsoft\\Windows\\Maintenance\\WinSAT",
+    "\\Microsoft\\Windows\\Maps\\MapsUpdateTask",
+    "\\Microsoft\\Windows\\Time Synchronization\\ForceSynchronizeTime",
+    "\\Microsoft\\Windows\\Time Synchronization\\SynchronizeTime",
+    "\\Microsoft\\Windows\\CloudExperienceHost\\CreateObjectTask",
+    "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+    "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenarioDownload",
+    "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+    "\\Microsoft\\Windows\\Autochk\\Proxy",
+    "\\Microsoft\\Windows\\Defrag\\ScheduledDefrag",
+    "\\Microsoft\\Windows\\Office\\OfficeTelemetry",
+    "\\Microsoft\\Windows\\Office\\OfficeTelemetryAgentFallBack"
+  ],
+  "protectedPatterns": [
+    "WindowsUpdate",
+    "UpdateOrchestrator",
+    "Windows Defender",
+    "Defender",
+    "User_Feed_Synchronization",
+    "OneDrive",
+    "License"
+  ]
+}

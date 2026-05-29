@@ -1,0 +1,25 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-runtime-trim-pack",
+      "name": "Runtime trim",
+      "plainEnglish": "Light process trim on demand — bloat kills and standby clear, no heavy packs.",
+      "category": "Process",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-gaming-focus-pack",
+      "name": "Gaming focus",
+      "plainEnglish": "Game Mode, HAGS, DVR off, latency and CPU park — no debloat.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true }
+    }
+  ]
+}

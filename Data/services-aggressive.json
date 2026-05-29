@@ -1,0 +1,21 @@
+[
+  "icssvc",
+  "iphlpsvc",
+  "IpxlatCfgSvc",
+  "LanmanWorkstation",
+  "PcaSvc",
+  "PolicyAgent",
+  "QWAVE",
+  "RasMan",
+  "SCPolicySvc",
+  "SgrmBroker",
+  "sysmain",
+  "TermService",
+  "UevAgentDriver",
+  "UevAgentService",
+  "WSearch",
+  "XblAuthManager",
+  "XblGameSave",
+  "XboxNetApiSvc",
+  "XboxGipSvc"
+]

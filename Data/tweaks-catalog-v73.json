@@ -1,0 +1,15 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-feel-ultra-pack",
+      "name": "5s Feel Ultra (v95)",
+      "plainEnglish": "Everything in Feel Prime plus input omega, desktop snappy, and memory responsiveness — closest to a fresh PC.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true }
+    }
+  ]
+}

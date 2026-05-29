@@ -1,0 +1,66 @@
+{
+  "safety": [
+    "Change ONE setting at a time → Save (F10) → boot Windows → stress test.",
+    "Wrong DRAM voltage can corrupt data. Wrong CPU voltage can damage chips.",
+    "Use HWiNFO64 + OCCT or TM5 for RAM, Cinebench/YC for CPU.",
+    "Clear CMOS if PC won't POST."
+  ],
+  "dram": {
+    "title": "DRAM — timings, voltage, tightening",
+    "steps": [
+      "Enable XMP/EXPO/DOCP first (Profile 1). Boot and verify in Task Manager → Performance → Memory speed matches kit (e.g. 6000 MT/s).",
+      "If unstable: raise DRAM voltage +0.02V (e.g. 1.35 → 1.37V) — stay within kit spec on QVL list.",
+      "Primary timings (AMD: SOC 1.20–1.25V start; Intel: VCCSA/VCCIO per board guide):",
+      "  • tCL (CAS) — lower = tighter, harder (start with XMP values only)",
+      "  • tRCD, tRP, tRAS — only lower 1–2 if TM5 passes 3 cycles",
+      "  • Command Rate: try 1T only if board + kit support it (2T is safer)",
+      "Gear: Intel 12th+ — Gear 1 for 1:1 up to ~6400 on many chips; Gear 2 if unstable.",
+      "AMD: MCLK = MEMCLK sync (1:1) for best latency until FCLK wall (~2000 MHz on many).",
+      "Tightening order: frequency stable → tCL -1 → tRCD/tRP -1 → test TM5 each step.",
+      "Stop if WHEA errors, blue screens, or game crashes in first 10 minutes."
+    ]
+  },
+  "amdPbo": {
+    "title": "AMD — PBO & Curve Optimizer",
+    "menus": ["Advanced → AMD Overclocking → Precision Boost Overdrive", "Or: Ai Tweaker → AMD PBO"],
+    "steps": [
+      "EXPO ON first. Cooler must handle +30–50W boost.",
+      "PBO: Advanced → Limits: Motherboard (or PPT/TDC/EDC manual only if you know your cooler).",
+      "Scalar: 1X for daily. 2X+ = more heat/noise.",
+      "Curve Optimizer: All Cores, start -10. Test 30 min Cinebench + game.",
+      "If crash: -5. If stable 30 min: try -15. Sweet spot often -15 to -30 per chip.",
+      "CO negative = undervolt curve = cooler + often higher boost.",
+      "Do NOT set manual all-core MHz until CO is stable.",
+      "PBO2 / Thermal limits: leave auto unless thermal throttling in HWiNFO."
+    ]
+  },
+  "intelOc": {
+    "title": "Intel — turbo, undervolt, RAM",
+    "steps": [
+      "XMP Profile 1. Leave Turbo Boost ON.",
+      "13th/14th gen: follow Intel undervolt guides for your exact CPU (microcode matters).",
+      "Disable C-States only for lowest latency desktop — louder idle.",
+      "Ring/Cache ratio: leave Auto unless advanced OC guide for your chip.",
+      "Vcore offset undervolt: -0.050V steps, test Cinebench — watch WHEA in Event Viewer."
+    ]
+  },
+  "voltage": {
+    "title": "Voltage tightening (careful)",
+    "rules": [
+      "Never exceed manufacturer max for DRAM (check sticker / QVL).",
+      "AMD SOC: 1.10–1.25V typical for DDR5; above 1.30V risky for IMC.",
+      "Intel VCCSA/VCCIO: follow board vendor 14th gen guide — often 1.25–1.35V max daily.",
+      "CPU: prefer Curve Optimizer / offset undervolt over raising voltage for FPS.",
+      "LLC (Load Line Calibration): Level 3–4 on ASUS often; too high = overshoot heat."
+    ]
+  },
+  "postOc": {
+    "title": "After BIOS — Windows",
+    "steps": [
+      "Resizable BAR + Above 4G ON (NVIDIA/AMD modern GPUs).",
+      "HPET: leave enabled on Win11 unless you benchmark both ways.",
+      "In 5s Tweaks: FULL OPTI + reboot — target under 50 idle processes.",
+      "GPU driver: clean install (DDU) after major BIOS RAM changes if display glitches."
+    ]
+  }
+}

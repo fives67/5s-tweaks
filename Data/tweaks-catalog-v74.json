@@ -1,0 +1,35 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-win11-slim-pack",
+      "name": "Win11 slim pack",
+      "plainEnglish": "Widgets, Copilot, tips, and consumer fluff off — desktop stays fast.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-pro-perf-pack",
+      "name": "Pro perf",
+      "plainEnglish": "Power plan, MMCSS, timer, and input path tuned for gaming feel.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true }
+    },
+    {
+      "id": "5s-bloat-scrub-v5-pack",
+      "name": "Bloat scrub v5",
+      "plainEnglish": "Extra pass on OEM junk, telemetry tasks, and idle services.",
+      "category": "Debloat",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

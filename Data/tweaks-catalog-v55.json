@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-singularity-pack",
+      "name": "5s SINGULARITY",
+      "plainEnglish": "Ultimate stack: APEX + INTEL kill + startup wipe + Process Sentinel (kills bloat every 10m for 6h). Cold reboot after.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    },
+    {
+      "id": "5s-process-sentinel-pack",
+      "name": "Process Sentinel guard",
+      "plainEnglish": "SYSTEM task re-kills bloat processes every 10 minutes for 6 hours after apply.",
+      "category": "Performance",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    }
+  ]
+}

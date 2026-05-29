@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-goat-pack",
+      "name": "5s GOAT process trim",
+      "plainEnglish": "Maximum safe process drop: PRO GAMER + shell nuke + nuclear idle. Target ~28–48 after reboot.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-ethernet-zero-ping-pack",
+      "name": "5s Ethernet ZERO-PING",
+      "plainEnglish": "For wired Ethernet with fast link (100+ Mbps) or speed test 87.76↓ / 104.18↑. Full latency stack.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

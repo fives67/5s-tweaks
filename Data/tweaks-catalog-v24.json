@@ -1,0 +1,37 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-background-nuke-pack",
+      "name": "5s Background NUKE",
+      "plainEnglish": "Turns off ALL background apps (global + per-app). Clears startup junk. Kills bloat processes. Keeps Discord, Cursor, Brave, Snipping Tool.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-unused-apps-pack",
+      "name": "5s Remove unused apps",
+      "plainEnglish": "Uninstalls bloat Store apps and unused programs (Teams, Xbox app, Candy Crush, etc.). Does NOT delete desktop folders or your daily apps.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-real-opti-pack",
+      "name": "5s REAL OPTI — everything",
+      "plainEnglish": "Background nuke + remove unused apps + process 50 + network ULTRA + GPU + gaming. Biggest real-world difference. Reboot after.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

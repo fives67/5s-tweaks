@@ -1,0 +1,61 @@
+{
+  "profiles": [
+    {
+      "minBuild": 26200,
+      "maxBuild": 29999,
+      "displayVersions": ["25H2"],
+      "label": "Windows 11 25H2",
+      "extraTweakIds": [
+        "win11-widgets-off",
+        "win11-copilot-policy-off",
+        "storage-sense-off",
+        "hidden-tweak-menu-show-delay",
+        "win11-25h2-tune-pack"
+      ]
+    },
+    {
+      "minBuild": 26100,
+      "maxBuild": 26199,
+      "displayVersions": ["24H2"],
+      "label": "Windows 11 24H2",
+      "extraTweakIds": [
+        "win11-widgets-off",
+        "win11-copilot-policy-off",
+        "storage-sense-off",
+        "hidden-tweak-menu-show-delay"
+      ]
+    },
+    {
+      "minBuild": 22631,
+      "maxBuild": 26099,
+      "displayVersions": ["23H2"],
+      "label": "Windows 11 23H2",
+      "extraTweakIds": [
+        "win11-widgets-off",
+        "win11-copilot-policy-off",
+        "storage-sense-off",
+        "hidden-tweak-menu-show-delay"
+      ]
+    },
+    {
+      "minBuild": 22000,
+      "maxBuild": 22630,
+      "label": "Windows 11 21H2–22H2",
+      "extraTweakIds": [
+        "win11-widgets-off",
+        "storage-sense-off",
+        "hidden-tweak-menu-show-delay"
+      ]
+    },
+    {
+      "minBuild": 19041,
+      "maxBuild": 21999,
+      "label": "Windows 10 2004+",
+      "extraTweakIds": [
+        "telemetry-disable-pack",
+        "storage-sense-off",
+        "hidden-tweak-menu-show-delay"
+      ]
+    }
+  ]
+}

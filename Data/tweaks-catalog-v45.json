@@ -1,0 +1,48 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-fivem-ultimate-safe-pack",
+      "name": "5s FiveM ULTIMATE (safe display + max FPS)",
+      "plainEnglish": "Fixes upside-down/errors: safe display + correct resolution in settings.xml + max FPS + laptop zero-latency network. Close FiveM before apply.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    },
+    {
+      "id": "fivem-display-safe-pack",
+      "name": "FiveM display SAFE",
+      "plainEnglish": "Landscape lock + Game DVR off without broken fullscreen optimization regs (common upside-down fix).",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "fivem-display-repair-pack",
+      "name": "FiveM display REPAIR",
+      "plainEnglish": "Restore latest settings.xml backup + re-apply safe video resolution. Use if game launches upside-down.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "gta-settings-safe-apply",
+      "name": "GTA settings SAFE apply",
+      "plainEnglish": "Patches graphics + video (resolution, aspect, borderless) in settings.xml with backup — prevents display glitches.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

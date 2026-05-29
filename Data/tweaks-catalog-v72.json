@@ -1,0 +1,35 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-feel-prime-pack",
+      "name": "5s Feel Prime (v94)",
+      "plainEnglish": "Max snappy feel: input, MMCSS, power, network insane, GPU hints — no extra app removal.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true, "CompetitiveNetwork": true }
+    },
+    {
+      "id": "5s-input-omega-pack",
+      "name": "5s Input Omega",
+      "plainEnglish": "Mouse/keyboard latency + menu delay zero + pointer precision off.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-desktop-snappy-pack",
+      "name": "5s Desktop Snappy",
+      "plainEnglish": "UI animations trimmed, hung apps killed faster, responsiveness registry max.",
+      "category": "System",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "description": "Start Menu folders/shortcuts removed on FULL OPTI. Gaming apps (Steam, GTA, Brave) are kept via apps-keep-list.",
+  "folderNamePatterns": [
+    "*XAMPP*", "*xampp*", "*WinSCP*", "*winscp*", "*OpenVPN*", "*openvpn*",
+    "Microsoft*", "Xbox*", "Windows *", "*Edge*", "*Copilot*", "*Teams*",
+    "*Skype*", "*OneDrive*", "*Office Tools*", "*Accessories*",
+    "*Get Help*", "*Feedback*", "*Clipchamp*", "*Solitaire*", "*Your Phone*",
+    "*Phone Link*", "*Mixed Reality*", "*Dev Home*", "*Zune*", "*Maps*",
+    "*News*", "*Weather*", "*To Do*", "*Whiteboard*", "*Power Automate*"
+  ],
+  "fileNamePatterns": [
+    "*XAMPP*", "*WinSCP*", "*OpenVPN*", "*Microsoft*", "*Xbox*", "*Edge*",
+    "*Store*", "*Copilot*", "*Teams*", "*OneDrive*", "*Get Help*", "*Feedback*"
+  ],
+  "exactFolders": [
+    "Microsoft Office", "Microsoft Edge", "Microsoft Tools", "Windows Accessories",
+    "Xbox", "Accessibility", "Windows Kits", "Maintenance"
+  ]
+}

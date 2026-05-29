@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND",
+      "plainEnglish": "Best-of-best: SINGULARITY + WinPerf NEXUS + 4× auto-heal + Sentinel every 5m for 12h. The ultimate FULL OPTI.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    },
+    {
+      "id": "5s-win-perf-nexus-pack",
+      "name": "WinPerf NEXUS",
+      "plainEnglish": "Uncommon registry: SystemResponsiveness 0, network throttle off, MMCSS games high, ultimate power plan.",
+      "category": "Performance",
+      "risk": "Safe",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    }
+  ]
+}

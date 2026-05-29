@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v8",
+      "plainEnglish": "OMEGA v8: PROCESS OMEGA 3-pass trim, Ethernet OMEGA wired stack, Sentinel every 3m, 6× auto-heal. Lowest ping + processes.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "Insane": true }
+    },
+    {
+      "id": "5s-ethernet-omega-pack",
+      "name": "Ethernet OMEGA",
+      "plainEnglish": "Maximum wired latency: Nagle off per-interface, RSS, LSO/RSC off, Cloudflare+Quad9 DNS, TCP windows, interrupt moderation off.",
+      "category": "Network",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true }
+    }
+  ]
+}

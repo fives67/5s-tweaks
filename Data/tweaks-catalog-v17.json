@@ -1,0 +1,40 @@
+{
+  "tweaks": [
+    {
+      "id": "fivem-complete-pack",
+      "name": "FiveM — complete (all-in-one)",
+      "description": "Every FiveM tweak: GTA settings, Windows MAX, network, parking, mem trim, cache, process trim. Use the FiveM button in the app.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "impact": ["FPS", "Latency", "RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "process-count-mega-pack",
+      "name": "Process count MEGA (target ~70–90 idle)",
+      "description": "Maximum safe background trim: Process Hunter + scheduled tasks + svchost grouping + services + kills. Reboot required for biggest drop.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "impact": ["RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "ProcessHunter": true, "MaxDebloat": true }
+    },
+    {
+      "id": "laptop-quiet-cool-pack",
+      "name": "Laptop — quiet fans & less heat",
+      "description": "Balanced power, caps turbo on battery, kills bloat, SysMain off. Use when fans are loud/vibrating. Plug in + FiveM preset for gaming FPS.",
+      "category": "Power",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["CPU"],
+      "desktop": false,
+      "laptop": true,
+      "profiles": { "LaptopQuiet": true }
+    }
+  ]
+}

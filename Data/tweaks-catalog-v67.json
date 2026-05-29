@@ -1,0 +1,104 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v17",
+      "plainEnglish": "Peak build: fewer processes, FLAT ZERO network, all PRO game hooks, Outlook safe, display preserved.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-network-flat-zero-pack",
+      "name": "Wi-Fi + Ethernet FLAT ZERO",
+      "plainEnglish": "Maximum latency profile on every active adapter — lowest practical ping (ISP/route still apply).",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-pro-valorant-pack",
+      "name": "5s PRO Valorant",
+      "plainEnglish": "Competitive stack: Game Mode, DVR off, MMCSS, FLAT ZERO network, Valorant priority hints.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-pro-apex-pack",
+      "name": "5s PRO Apex Legends",
+      "plainEnglish": "Apex competitive: latency, thermal headroom, windowed optimization, network max.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-pro-cs2-pack",
+      "name": "5s PRO Counter-Strike 2",
+      "plainEnglish": "CS2 low-latency: timer, priority separation, CS2 pack, FLAT ZERO network.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-pro-cod-pack",
+      "name": "5s PRO Call of Duty",
+      "plainEnglish": "COD network + competitive Windows stack + GPU hints for your card.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-pro-roblox-pack",
+      "name": "5s PRO Roblox",
+      "plainEnglish": "Roblox CPU/network friendly — Game Mode, DVR off, process trim, laptop desktop feel.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-pro-fortnite-max-pack",
+      "name": "5s PRO Fortnite MAX",
+      "plainEnglish": "Everything competitive for Fortnite on top of your PC base — insane latency stack.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-pro-fivem-max-pack",
+      "name": "5s PRO FiveM MAX",
+      "plainEnglish": "FiveM god mode + GTA audio repair + network + GPU for your card.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-bloat-ultra-v17-pack",
+      "name": "5s Bloat ultra v17",
+      "plainEnglish": "Extra OEM/Store/telemetry process kills + service re-verify — Outlook & keep list safe.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

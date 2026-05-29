@@ -1,0 +1,15 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-edge-remove-complete-pack",
+      "name": "5s Remove Microsoft Edge completely",
+      "plainEnglish": "Uninstalls Edge, disables edgeupdate services, removes tasks/Appx, sets Brave default. WebView2 may stay for Discord/Cursor.",
+      "category": "Browser",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v19 MAX",
+      "plainEnglish": "Ultimate build: removes Office, Edge, Copilot, all bloat; cleans temp/logs every run; max performance.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-office-annihilate-pack",
+      "name": "Remove Office & Outlook completely",
+      "plainEnglish": "Stops Office processes, uninstalls Office/Outlook Appx and Win32, removes shortcuts.",
+      "category": "Apps",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-copilot-annihilate-pack",
+      "name": "Copilot & widgets annihilate",
+      "plainEnglish": "Disables Copilot, Widgets, Bing feeds, related services and Store packages.",
+      "category": "Privacy",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-session-hygiene-pack",
+      "name": "Session hygiene MAX",
+      "plainEnglish": "Clears temp folders, logs, recycle bin, and junk caches.",
+      "category": "Cleanup",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-bloat-ultra-v19-pack",
+      "name": "5s Bloat ultra v19",
+      "plainEnglish": "Office + Edge + Copilot + native process passes + service enforcement.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

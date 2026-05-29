@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-space-max-pack",
+      "name": "5s Space MAX cleanup",
+      "plainEnglish": "Clears all safe temp, caches, recycle bin, update downloads, GPU caches — max free disk space.",
+      "category": "Cleanup",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-process-ascend-pack",
+      "name": "5s ASCEND process trim",
+      "plainEnglish": "Deepest safe process drop: GOAT + extra services + bloat kill. Target ~22–42 idle after reboot.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

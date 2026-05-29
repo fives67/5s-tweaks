@@ -1,0 +1,44 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-gpu-intel-guide",
+      "name": "Intel GPU visual guide",
+      "plainEnglish": "Opens step-by-step screenshots for Intel HD Graphics / Command Center.",
+      "category": "GPU",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-gpu-amd-guide",
+      "name": "AMD GPU visual guide",
+      "plainEnglish": "Opens Adrenalin screenshots — Advanced, Features, Display.",
+      "category": "GPU",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-amd-gpu-tweaks-pack",
+      "name": "AMD TWEAKS (registry)",
+      "plainEnglish": "Applies Radeon tessellation + disables Ultra Low Power State per GPU class.",
+      "category": "GPU",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-network-insane-pack",
+      "name": "5s Network INSANE",
+      "plainEnglish": "FLAT ZERO + extra TCP tuning, adapter power off, DNS 1.1.1.1.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

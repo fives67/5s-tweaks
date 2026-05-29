@@ -1,0 +1,61 @@
+NVIDIA CLEAN DRIVER — NVCleanstall (step by step)
+=================================================
+
+WHEN YOU NEED THIS
+------------------
+• Stutter, crashes, or weird FPS after a Windows update
+• You used DDU or old cleaners before
+• Driver version mismatch in Device Manager
+
+WHAT 5s DOES AUTOMATICALLY
+----------------------------
+• Safe cache clean (shader/DX cache only — drivers stay installed)
+• Registry performance hints + Control Panel screenshot guide
+
+WHAT YOU DO (15 minutes)
+------------------------
+STEP 1 — Prepare
+  • Close FiveM, GTA, Fortnite, and any game launcher
+  • Close GeForce Experience if open
+  • Plug in laptop charger if on battery
+
+STEP 2 — Open NVCleanstall from 5s
+  • Tutorials → Fix services → Open NVCleanstall
+    OR open: Assets\Tools\NVCleanstall_1.16.0.exe beside 5sTweaks.exe
+
+STEP 3 — In NVCleanstall
+  • Select your exact GPU (e.g. RTX 3060 Laptop)
+  • Driver version: latest Game Ready unless you know a stable older one
+  • Components to install:
+      ✓ Display Driver
+      ✓ PhysX (optional)
+      ✓ HD Audio Driver (only if you use HDMI/DP sound)
+  • Components to SKIP (fewer processes):
+      ✗ GeForce Experience (optional — you can install later)
+      ✗ Telemetry / extra apps if the tool offers them
+  • Click Install → wait → reboot when asked
+
+STEP 4 — After reboot
+  • Open 5s Tweaks → Tutorials → NVIDIA Control Panel screenshot
+  • Match: Power = Prefer maximum performance
+  • Low Latency Mode = On
+  • Texture filtering = Performance
+  • V-Sync = Off (unless you want cap)
+
+STEP 5 — FiveM only
+  • Delete FiveM cache once: %localappdata%\FiveM\FiveM.app\data\cache
+
+STEP 6 — Run 5s FULL OPTI
+  • Do driver install FIRST, reboot, THEN Home → LOAD FULL OPTI → Apply
+  • Do not run NVCleanstall and FULL OPTI in the same minute
+
+TURN SUPERFETCH BACK ON?
+------------------------
+If games load slow the second time you open them:
+  Tutorials → Fix services → Enable SysMain only → reboot
+
+DO NOT
+------
+• Run random cleaner.bat files from the internet as Administrator
+• Disable Windows Display Driver Foundation services manually
+• Uninstall GPU driver with unknown scripts while games are open

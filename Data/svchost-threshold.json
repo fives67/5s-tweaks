@@ -1,0 +1,16 @@
+{
+  "note": "Values are in KB and set ABOVE installed RAM so Windows groups services into fewer svchost.exe processes (lower process count). Reboot required.",
+  "thresholds": [
+    { "minGb": 0, "maxGb": 5, "value": 8388608 },
+    { "minGb": 5, "maxGb": 7, "value": 12582912 },
+    { "minGb": 7, "maxGb": 11, "value": 16777216 },
+    { "minGb": 11, "maxGb": 15, "value": 25165824 },
+    { "minGb": 15, "maxGb": 23, "value": 33554432 },
+    { "minGb": 23, "maxGb": 31, "value": 50331648 },
+    { "minGb": 31, "maxGb": 47, "value": 67108864 },
+    { "minGb": 47, "maxGb": 63, "value": 83886080 },
+    { "minGb": 63, "maxGb": 95, "value": 134217728 },
+    { "minGb": 95, "maxGb": 127, "value": 167772160 },
+    { "minGb": 127, "maxGb": 9999, "value": 268435456 }
+  ]
+}

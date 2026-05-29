@@ -1,0 +1,34 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v12 EDGE GONE",
+      "plainEnglish": "v12: BLOAT ANNIHILATOR removes Edge + Microsoft bloat, native C 14-pass, full opti, lowest processes.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-edge-annihilate-pack",
+      "name": "Microsoft Edge ANNIHILATE",
+      "plainEnglish": "Kills all Edge processes, uninstalls Edge, blocks reinstall, deletes folders, disables update services.",
+      "category": "Debloat",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-bloat-annihilator-pack",
+      "name": "ALL BLOAT ANNIHILATOR",
+      "plainEnglish": "Edge annihilate + Microsoft purge + native C + INTEL 8-pass — maximum process drop.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

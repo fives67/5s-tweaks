@@ -1,0 +1,37 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-elite-48-pack",
+      "name": "5s Process ELITE 48",
+      "plainEnglish": "ELITE 55 + extra safe services — lowest process count (~48-70 idle after reboot).",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-laptop-silent-whisper-pack",
+      "name": "5s Laptop SILENT — stop buzzing",
+      "plainEnglish": "Quiet fans on battery, softer boost on AC when browsing. Use PRO gaming packs when plugged in for FPS.",
+      "category": "Power",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": false,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-laptop-gaming-ac-pack",
+      "name": "5s Laptop gaming on AC",
+      "plainEnglish": "Unpark CPU + High Performance when charger plugged — use before Fortnite/FiveM.",
+      "category": "Power",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": false,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

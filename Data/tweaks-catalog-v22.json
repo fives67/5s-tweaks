@@ -1,0 +1,158 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-svchost-mega-pack",
+      "name": "5s SvcHost mega grouping",
+      "plainEnglish": "Merges Windows services into fewer svchost.exe processes. Biggest drop after reboot. Safe for daily use.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-process-50-pack",
+      "name": "5s Process 50 — maximum trim",
+      "plainEnglish": "Ultra process trim + mega svchost + services + junk cleanup + background block. Reboot twice if needed.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "MinimalWindows": true }
+    },
+    {
+      "id": "5s-junk-cleanup-pack",
+      "name": "5s Junk cleanup (safe)",
+      "plainEnglish": "Deletes temp files, logs, and copy-named junk on desktop only. Does NOT remove folders or apps you use.",
+      "category": "System",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-latency-pack",
+      "name": "5s Network & input latency",
+      "plainEnglish": "ExitLag-style TCP tweaks, input delay regs, mouse/keyboard optimization.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "CompetitiveNetwork": true }
+    },
+    {
+      "id": "5s-system-pack",
+      "name": "5s System debloat",
+      "plainEnglish": "Disables unneeded services, telemetry, Xbox background, widgets, and extra Windows tasks.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "MaxDebloat": true }
+    },
+    {
+      "id": "5s-power-pack",
+      "name": "5s Power responsiveness",
+      "plainEnglish": "High performance plan + responsiveness registry. No CPU 100% parking trap.",
+      "category": "Power",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-fivem-pack",
+      "name": "5s FiveM max pack",
+      "plainEnglish": "Network latency + NVIDIA safe + FiveM performance + GTA settings for your GPU.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-fortnite-pack",
+      "name": "5s Fortnite competitive",
+      "plainEnglish": "Game Mode, DVR off, latency network, MMCSS high priority. FPS depends on your PC — tweaks remove overhead.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-nvidia-safe-pack",
+      "name": "5s NVIDIA safe registry",
+      "plainEnglish": "Safe GPU registry + open the visual guide matching NVIDIA Control Panel screenshot.",
+      "category": "GPU",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-mouse-keyboard-pack",
+      "name": "5s Mouse & keyboard",
+      "plainEnglish": "MarkC mouse fix + input registry tweaks for lower delay.",
+      "category": "Input",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-cpu-park-gaming-pack",
+      "name": "5s CPU unpark (gaming)",
+      "plainEnglish": "Unparks CPU cores on AC power for max FPS. Louder fans. Use 5s quiet pack when not gaming.",
+      "category": "Power",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-cpu-park-quiet-pack",
+      "name": "5s CPU park (quiet)",
+      "plainEnglish": "Allows core parking on battery / balanced — cooler and quieter when not gaming.",
+      "category": "Power",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-bottleneck-pack",
+      "name": "5s Bottleneck helper",
+      "plainEnglish": "Disables fullscreen optimizations, HAGS, Game Mode, network throttle — reduces CPU/GPU wait.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-network-zero-ping-pack",
+      "name": "5s Network — lowest ping",
+      "plainEnglish": "Full ExitLag-style TCP + DNS 1.1.1.1 + throttling off. Cannot create literal 0ms ping — lowers delay.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "CompetitiveNetwork": true }
+    }
+  ]
+}

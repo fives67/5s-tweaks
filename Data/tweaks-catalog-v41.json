@@ -1,0 +1,15 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-abyss-pack",
+      "name": "5s ABYSS process trim",
+      "plainEnglish": "Maximum safe process drop: NULL + all elite service lists + SvcHost merge. MUST reboot — count drops after restart (not before). Target ~35–55 idle.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

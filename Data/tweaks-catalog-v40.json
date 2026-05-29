@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-zero-pack",
+      "name": "5s ZERO process trim",
+      "plainEnglish": "Apex process drop: ASCEND + ZERO services + background off. Target ~18–35 idle after reboot.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-process-null-pack",
+      "name": "5s NULL process trim",
+      "plainEnglish": "Beyond ZERO: NULL session trim + extra tasks off. FULL OPTI uses this. Target ~16–32 idle after reboot.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

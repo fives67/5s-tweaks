@@ -1,0 +1,36 @@
+{
+  "description": "v3 max bloat — Edge, widgets, Xbox, OEM, telemetry. Respects apps-keep-list.",
+  "bloat": [
+    "SearchHost", "SearchIndexer", "SearchProtocolHost", "SearchFilterHost", "SearchApp",
+    "StartMenuExperienceHost", "WidgetService", "Widgets", "ShellExperienceHost",
+    "GameBar", "GameBarPresenceWriter", "GameBarFTServer", "XboxPcApp", "XboxGameBarWidgets", "XboxApp",
+    "YourPhoneAppProxy", "PhoneExperienceHost", "CrossDeviceResume", "CrossDeviceService", "PhoneLink",
+    "MicrosoftEdgeUpdate", "MicrosoftEdgeSH", "MicrosoftEdgeWebview2Setup", "MicrosoftEdge",
+    "msedge", "msedgewebview2", "identity_helper", "elevation_service", "browser_broker", "pwahelper",
+    "Microsoft.SharePoint", "OneDrive", "OneDriveStandaloneUpdater", "FileCoAuth",
+    "Copilot", "WidgetsPlatform", "WebViewHost", "WebExperienceHost", "MicrosoftStartFeedProvider",
+    "TextInputHost", "SystemSettings", "LockApp", "Video.UI",
+    "Teams", "ms-teams", "SkypeApp", "SkypeBackgroundHost",
+    "WinStore.App", "MicrosoftNews", "NewsAndInterests",
+    "MusNotification", "MusNotificationUx", "CompatTelRunner", "DeviceCensus", "DeviceSetupManager",
+    "AdobeUpdateService", "AdobeARM", "CCXProcess", "CCLibrary", "Creative Cloud", "CoreSync", "AGSService",
+    "jusched", "jucheck", "iTunesHelper", "AppleMobileDeviceService",
+    "Dropbox", "DropboxUpdate", "GoogleDriveFS", "GoogleDriveSync",
+    "slack", "Zoom", "CptHost", "ZoomIt", "Spotify", "SpotifyWebHelper",
+    "msteamsupdate", "SDXHelper",
+    "backgroundTaskHost", "BackgroundTransferHost",
+    "OmenCommandCenter", "OmenCap", "OmenInstallMonitor", "HPSystemEventUtilityHost",
+    "TouchpointAnalyticsClient", "HPAudioSwitch", "SysInfoCap", "HPCommRecovery", "WildTangentHelperService",
+    "HPJumpStartBridge", "HPSupportSolutionsFramework", "HPEnhanced", "OMENAudio",
+    "TabTip", "InputApp", "cortana", "Cortana",
+    "WidgetBoard", "CrossDevice", "YourPhone"
+  ],
+  "review": [
+    "RuntimeBroker", "ApplicationFrameHost", "dllhost", "sihost", "taskhostw",
+    "ctfmon", "fontdrvhost", "WmiPrvSE", "AggregatorHost", "SecurityHealthSystray"
+  ],
+  "windowsCore": [
+    "csrss", "wininit", "winlogon", "services", "lsass", "svchost", "dwm", "explorer",
+    "smss", "Registry", "Memory Compression", "System", "Idle", "Secure System", "conhost"
+  ]
+}

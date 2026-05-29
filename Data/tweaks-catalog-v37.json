@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-pro-gamer-pack",
+      "name": "5s PRO GAMER process trim",
+      "plainEnglish": "Insane process drop: ELITE + pro services + latency + timer + MMCSS. Reboot required. Target ~35–55 idle.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-pro-gamer-full-opti-pack",
+      "name": "5s PRO GAMER FULL OPTI",
+      "plainEnglish": "Same as FULL OPTI PC but uses PRO GAMER process trim + gaming latency stack.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

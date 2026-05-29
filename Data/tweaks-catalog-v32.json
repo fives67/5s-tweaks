@@ -1,0 +1,59 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-full-device-opti-pack",
+      "name": "5s FULL OPTI — PC base",
+      "plainEnglish": "Maximum PC profile only: Edge off, bloat removed, ELITE 55 + SvcHost ULTRA, network, GPU hints, brightness fix. No Fortnite/FiveM — add those separately on Gaming.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-svchost-ultra-pack",
+      "name": "5s SvcHost ULTRA merge",
+      "plainEnglish": "Strongest svchost grouping above EXTREME — fewer processes after reboot.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-pro-fortnite-pack",
+      "name": "5s PRO Fortnite",
+      "plainEnglish": "Competitive Fortnite on top of FULL OPTI: DVR off, latency, mouse, bottleneck, NVIDIA hints.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-pro-fivem-pack",
+      "name": "5s PRO FiveM",
+      "plainEnglish": "FiveM + GTA settings + network + GPU for your card. Apply after PC base FULL OPTI.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-display-brightness-fix",
+      "name": "5s Brightness slider fix",
+      "plainEnglish": "Re-enables sensor services and power settings so Fn keys and Settings brightness work again.",
+      "category": "Display",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

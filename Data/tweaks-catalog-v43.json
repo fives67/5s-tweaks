@@ -1,0 +1,48 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-debulk-ultra-pack",
+      "name": "5s DEBULK ULTRA",
+      "plainEnglish": "Kills Windows Search, trims WebView2, removes Store, locks Windows Update, removes Edge. Brave-only. Big process drop after reboot.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-wifi-zero-ping-pack",
+      "name": "5s Wi-Fi ZERO-PING",
+      "plainEnglish": "Auto-detects your Wi-Fi adapter and applies competitive latency (TCP, DNS 1.1.1.1, NIC power off). Best for Fortnite/FiveM on wireless.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-network-adaptive-zero-ping-pack",
+      "name": "5s Network adaptive ZERO-PING",
+      "plainEnglish": "Ethernet ZERO-PING if wired is fast, else Wi-Fi ZERO-PING auto-detect, else Network ULTRA.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-gaming-silent-thermal-pack",
+      "name": "5s Gaming SILENT thermal",
+      "plainEnglish": "Quieter fans while gaming: SysMain off, Game Mode, softer boost on laptop AC, background apps off.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

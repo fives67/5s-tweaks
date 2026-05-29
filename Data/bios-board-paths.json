@@ -1,0 +1,191 @@
+{
+  "boards": [
+    {
+      "match": "ROG|STRIX|PRIME|ProArt|TUF GAMING",
+      "vendor": "ASUS",
+      "enterKey": "DEL or F2",
+      "menuMap": [
+        "Press DEL repeatedly at boot → enter UEFI (EZ Mode)",
+        "F7 or click Advanced Mode (top right)",
+        "Ai Tweaker → DRAM → enable XMP / EXPO Profile 1",
+        "Ai Tweaker → Precision Boost Overdrive → Advanced → Limits: Motherboard (AMD only)",
+        "Advanced → AMD CBS → NBIO → Above 4G Decoding → Enabled",
+        "Advanced → PCI Subsystem → Resizable BAR → Enabled",
+        "Monitor → Q-Fan → set fan curve (quiet until 65°C, ramp to 80%)",
+        "Save & Exit (F10)"
+      ]
+    },
+    {
+      "match": "MAG|MPG|PRO|MEG|B650|B550|X670",
+      "vendor": "MSI",
+      "enterKey": "DEL",
+      "menuMap": [
+        "DEL at boot → BIOS",
+        "OC → A-XMP or EXPO → Profile 1",
+        "OC → CPU → PBO → Advanced → Motherboard limits (AMD)",
+        "Settings → Advanced → PCIe/PCI Subsystem → Re-Size BAR → Enabled",
+        "Hardware Monitor → set CPU fan curve",
+        "F10 Save & Reset"
+      ]
+    },
+    {
+      "match": "GIGABYTE|AORUS|B650|B550|X670|Z790|B760",
+      "vendor": "Gigabyte",
+      "enterKey": "DEL",
+      "menuMap": [
+        "DEL at boot",
+        "Tweaker → Extreme Memory Profile (XMP) → Profile 1",
+        "Tweaker → Advanced CPU Settings → AMD PBO if Ryzen",
+        "Settings → IO Ports → Above 4G → Enabled",
+        "Settings → IO Ports → Re-Size BAR → Auto/Enabled",
+        "Smart Fan 6 → adjust curve",
+        "F10 Save & Exit"
+      ]
+    },
+    {
+      "match": "LENOVO|ThinkPad|IdeaPad|Legion",
+      "vendor": "Lenovo",
+      "enterKey": "F1 or F2",
+      "menuMap": [
+        "F1 or F2 at boot → BIOS Setup",
+        "Configuration → USB always on → Disabled (optional)",
+        "Configuration → Network Boot → Disabled",
+        "Advanced → CPU setup → Intel Speed Shift / AMD CPPC → Enabled",
+        "Enable XMP/EXPO under Memory or Overclocking if shown",
+        "Exit → Save changes"
+      ]
+    },
+    {
+      "match": "Dell|Alienware|XPS|Inspiron|G15|G16",
+      "vendor": "Dell",
+      "enterKey": "F2",
+      "menuMap": [
+        "F2 at boot → BIOS",
+        "Performance → Intel Turbo Boost / AMD Boost → Enabled",
+        "System Configuration → SATA → AHCI",
+        "Enable XMP/EXPO in Overclocking or Memory",
+        "Secure Boot → off only if dual-booting Linux",
+        "F10 Save"
+      ]
+    },
+    {
+      "match": "HP|OMEN|Pavilion|Victus|EliteDesk|ProDesk|Hewlett",
+      "vendor": "HP",
+      "enterKey": "ESC → F10",
+      "menuMap": [
+        "Power on → tap ESC until Startup Menu → press F10 (BIOS Setup)",
+        "Omen/Victus: Advanced → Power → Hybrid Graphics = Discrete only / dGPU only",
+        "Advanced → Memory → XMP or Memory Profile = Profile 1 (if listed)",
+        "Advanced → PCI → Above 4G Decoding = Enabled",
+        "Advanced → PCI → Re-Size BAR = Enabled (RTX/RX modern GPUs)",
+        "Configuration → Fan Always On = Disabled (quieter idle)",
+        "Configuration → Boot Options → USB Boot = Disabled if unused",
+        "Advanced → CPU → Intel Speed Shift / Turbo = Enabled",
+        "Security → Secure Boot = On (leave on for Windows 11)",
+        "F10 Save and Exit — full reboot before Windows tweaks"
+      ]
+    },
+    {
+      "match": "ASRock|B650|B550|X670|Z790",
+      "vendor": "ASRock",
+      "enterKey": "F2 or DEL",
+      "menuMap": [
+        "F2/DEL at boot",
+        "OC Tweaker → XMP Profile 1 or EXPO",
+        "Advanced → AMD CBS → Above 4G → Enabled",
+        "Advanced → Re-Size BAR → Enabled",
+        "H/W Monitor → fan curve",
+        "F10 Save"
+      ]
+    },
+    {
+      "match": "Acer|Predator|Nitro|Swift|Aspire|Spin",
+      "vendor": "Acer",
+      "enterKey": "F2",
+      "menuMap": [
+        "Power on → tap F2 repeatedly (or DEL on some desktops)",
+        "Main → F12 Boot Menu if you only need boot order",
+        "Advanced → Intel VT-x / AMD-V → Enabled",
+        "Advanced → Turbo / Boost → Enabled",
+        "Boot → Fast Boot → Disabled while tuning (re-enable later)",
+        "Configuration → SATA Mode → AHCI",
+        "If XMP/EXPO appears under Advanced or OC → Profile 1",
+        "F10 Save and Exit — full power off/on before Windows tweaks"
+      ]
+    },
+    {
+      "match": "Microsoft Corporation|Surface|Surface Pro|Surface Laptop|Surface Book",
+      "vendor": "Microsoft Surface",
+      "enterKey": "Hold Volume Up + Power",
+      "menuMap": [
+        "Shut down fully. Hold Volume Up, press Power once, release when Surface logo appears",
+        "UEFI → Devices → disable unused peripherals if you never use them",
+        "Security → Secure Boot ON for Windows 11 (leave on unless dual-booting)",
+        "Boot Configuration → USB boot off if unused",
+        "Exit → Restart — Surface firmware updates separately in Windows Update",
+        "For RAM speed: many Surface models have fixed RAM — skip XMP guides"
+      ]
+    },
+    {
+      "match": "Samsung|Galaxy Book",
+      "vendor": "Samsung",
+      "enterKey": "F2",
+      "menuMap": [
+        "Restart → tap F2 at Samsung logo",
+        "Advanced → Fast Boot → Disabled while tuning",
+        "Advanced → Virtualization → Enabled",
+        "Boot → Secure Boot → On for Windows 11",
+        "Save (F10) and exit"
+      ]
+    },
+    {
+      "match": "Razer|Blade",
+      "vendor": "Razer",
+      "enterKey": "DEL or F1",
+      "menuMap": [
+        "Power off → hold DEL (some models F1) while pressing power",
+        "Advanced → Turbo Boost / AMD Boost → Enabled",
+        "Configuration → SATA → AHCI",
+        "Enable XMP/EXPO if shown under Performance or Memory",
+        "Disable unused wireless in BIOS only if you use Ethernet only",
+        "F10 Save"
+      ]
+    },
+    {
+      "match": "Toshiba|Dynabook|Satellite",
+      "vendor": "Toshiba / Dynabook",
+      "enterKey": "F2",
+      "menuMap": [
+        "F2 at boot → BIOS Setup",
+        "Advanced → Virtualization → Enabled",
+        "Boot → Secure Boot → per your Windows version",
+        "F10 Save"
+      ]
+    },
+    {
+      "match": "Fujitsu|Lifebook",
+      "vendor": "Fujitsu",
+      "enterKey": "F2",
+      "menuMap": [
+        "F2 at Fujitsu logo",
+        "Advanced → CPU Turbo → Enabled",
+        "Security → Secure Boot as needed for Windows 11",
+        "F10 Save"
+      ]
+    },
+    {
+      "match": ".*",
+      "vendor": "Generic (any PC)",
+      "enterKey": "DEL or F2",
+      "menuMap": [
+        "Common keys: DEL, F2, F10, ESC — try twice if the first key misses",
+        "Search: your laptop model + \"BIOS key\" on the manufacturer support page",
+        "Load Optimized Defaults → then enable XMP/EXPO (Profile 1) if you have it",
+        "Enable Resizable BAR / Above 4G for RTX 30/40 or RX 6000+ when listed",
+        "Disable Fast Boot while tuning; re-enable after tweaks are stable",
+        "Leave Secure Boot ON for Windows 11 unless you dual-boot Linux",
+        "Do NOT change CPU voltage until you follow a guide for your exact chip"
+      ]
+    }
+  ]
+}

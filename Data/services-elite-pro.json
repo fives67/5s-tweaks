@@ -1,0 +1,17 @@
+[
+  "Fax",
+  "RemoteRegistry",
+  "TabletInputService",
+  "TapiSrv",
+  "WbioSrvc",
+  "wisvc",
+  "RetailDemo",
+  "InventorySvc",
+  "defragsvc",
+  "wercplsupport",
+  "WMPNetworkSvc",
+  "SEMgrSvc",
+  "SCPolicySvc",
+  "WpcMonSvc",
+  "PimIndexMaintenanceSvc"
+]

@@ -1,0 +1,59 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-under-50-real-pack",
+      "name": "5s UNDER 50 REAL",
+      "plainEnglish": "Real process drop: Microsoft purge, Defender lean, startup wipe, service audit, svchost merge, junk clean. REBOOT required — aim under 50 idle.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "MaxDebloat": true, "MinimalWindows": true, "Insane": true }
+    },
+    {
+      "id": "5s-microsoft-purge-pack",
+      "name": "5s Microsoft PURGE",
+      "plainEnglish": "Removes Store/Copilot/Xbox Appx, Start Menu Microsoft shortcuts, WebView2 trim — real deletion not cosmetic.",
+      "category": "Apps",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-startup-annihilator-pack",
+      "name": "5s Startup annihilator",
+      "plainEnglish": "Removes Microsoft/Edge/OneDrive/Xbox from Run keys, Startup folders, and scheduled tasks.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-defender-lean-pack",
+      "name": "5s Defender LEAN",
+      "plainEnglish": "Disables Windows Defender services and real-time scan (fewer processes). Turn off Tamper Protection first if blocked.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-junk-annihilator-pack",
+      "name": "5s Junk annihilator",
+      "plainEnglish": "Temp, prefetch, cache, recycle bin — frees disk and trims background file work.",
+      "category": "System",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "tweaks": [
+    {
+      "id": "tool-core-parking-off",
+      "name": "Core parking OFF (ParkControl-style)",
+      "description": "Built-in replacement for ParkControl: unparks CPU cores on AC, aggressive boost, power throttling off. Reboot optional.",
+      "category": "CPU",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["FPS", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true, "Competitive": true }
+    },
+    {
+      "id": "tool-memreduct-full",
+      "name": "Mem Reduct — full RAM trim",
+      "description": "Trims working sets for running processes (Mem Reduct-style). Safe to run before/after gaming. Does not replace adding RAM.",
+      "category": "Memory",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "ProcessHunter": true, "LowEndPC": true }
+    },
+    {
+      "id": "tool-network-exitlag-style",
+      "name": "Network latency pack (ExitLag-style)",
+      "description": "TCP/adapter tuning + Cloudflare DNS + throttling off. Does not route traffic like ExitLag VPN — pairs well with Ethernet.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["Latency", "Network"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "Competitive": true, "CompetitiveNetwork": true }
+    },
+    {
+      "id": "game-fivem-gta-max-pack",
+      "name": "FiveM / GTA V — MAX FPS pack",
+      "description": "Full stack: core parking off, network pack, Game Mode, DVR off, HAGS, FSE, MMCSS, mem trim, FiveM cache clear, in-game hints.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["FPS", "Latency", "RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "game-gta-fivem-process-boost",
+      "name": "FiveM / GTA — live process priority",
+      "description": "Sets High priority on running FiveM/GTA processes. Start the game first, then apply.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "fivem-cache-clear",
+      "name": "FiveM — clear client cache",
+      "description": "Clears FiveM app cache folders (fixes stutter after server updates). Close FiveM before applying.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "gta-fivem-texture-hints",
+      "name": "GTA V / FiveM — graphics checklist",
+      "description": "Logs optimal in-game settings for your GPU vendor (textures, MSAA, population, NVIDIA/AMD panel).",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "all-in-one-gaming-suite",
+      "name": "All-in-one gaming suite",
+      "description": "ParkControl + Mem Reduct + ExitLag-style network + device MAX safe pack + mem trim. Best one-click before FiveM/CoD/Fortnite.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "impact": ["FPS", "Latency", "RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "win11-25h2-tune-pack",
+      "name": "Windows 11 25H2 tune pack",
+      "description": "Extra trims for 25H2 builds: widgets off, Copilot policy, storage sense, fast menus.",
+      "category": "System",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["CPU", "RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "gta-single-player-max-pack",
+      "name": "GTA V Story Mode — max FPS",
+      "description": "Story mode pack: visual perf, fullscreen opts, core parking, NVIDIA/AMD hints, SysMain off on low RAM.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "fivem-roleplay-network-pack",
+      "name": "FiveM RP — network stability",
+      "description": "RP servers: latency pack, DNS, delivery opt off, disable Teredo, timer resolution session boost.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["Latency"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "disable-game-dvr-fivem",
+      "name": "Disable Game DVR (FiveM overlay)",
+      "description": "Turns off Xbox Game Bar capture that steals FPS in FiveM.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

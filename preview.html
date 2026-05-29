@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5s Tweaks</title>
+  <style>
+    :root {
+      --bg: #0a0e0c;
+      --panel: #101614;
+      --card: #141c18;
+      --border: #243028;
+      --text: #eef8f0;
+      --muted: #8fa396;
+      --dim: #5c6f64;
+      --accent: #4ade80;
+      --accent-dim: #22c55e;
+      --accent-blue: #6ee7a0;
+      --danger: #f87171;
+      --font: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+      --mono: "Cascadia Mono", "Consolas", monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.45;
+    }
+    .banner {
+      text-align: center;
+      padding: 14px 20px;
+      background: linear-gradient(90deg, #142218, #0f1a14, #142218);
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .banner strong { color: var(--accent); font-weight: 600; }
+    .banner a { color: var(--accent-blue); }
+
+    .app {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      max-width: 1280px;
+      margin: 24px auto;
+      min-height: 720px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 24px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(74,222,128,.06);
+    }
+
+    .sidebar {
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      padding: 22px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+    .sidebar::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 3px;
+      height: 48px;
+      background: var(--accent);
+      border-radius: 0 2px 2px 0;
+      margin-top: 88px;
+      opacity: .9;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .logo {
+      width: 42px; height: 42px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #4ade80, #22c55e);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 15px;
+      color: #061008;
+    }
+    .brand h1 { font-size: 17px; font-weight: 600; }
+    .brand span { font-size: 11px; color: var(--dim); display: block; margin-top: 2px; }
+    .sidebar-note { font-size: 11px; color: var(--dim); margin-bottom: 18px; line-height: 1.4; }
+    .menu-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--dim);
+      margin-bottom: 8px;
+    }
+    .nav { list-style: none; flex: 1; }
+    .nav button {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-bottom: 2px;
+      transition: background .15s, color .15s;
+    }
+    .nav button:hover { background: #1a2420; color: var(--text); }
+    .nav button.active {
+      background: #1e2e24;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .sidebar-foot button {
+      width: 100%;
+      margin-top: 6px;
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .sidebar-foot button:hover { border-color: var(--accent-dim); color: var(--text); }
+
+    .main { padding: 22px 26px; background: var(--bg); overflow: auto; }
+    .top-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #1a2420;
+      color: var(--text);
+    }
+    .badge.ok { color: var(--accent); }
+    .live { font-size: 14px; margin-top: 6px; }
+    .explain { font-size: 12px; color: var(--dim); margin-top: 4px; max-width: 520px; }
+    .proc-box { text-align: right; }
+    .proc-box .label { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--dim); }
+    .proc-num { font-size: 48px; font-weight: 300; color: var(--accent); line-height: 1; }
+    .proc-bar {
+      width: 180px; height: 6px; background: #1a2420;
+      border-radius: 3px; margin: 12px 0 0 auto;
+      overflow: hidden;
+    }
+    .proc-bar span {
+      display: block; height: 100%; width: 38%;
+      background: var(--accent);
+      border-radius: 3px;
+    }
+    .proc-goal { font-size: 11px; color: var(--muted); max-width: 180px; margin-left: auto; }
+
+    .page-title { font-size: 21px; font-weight: 600; margin: 8px 0 4px; }
+    .page-hint { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+    }
+    .hero h2 { font-size: 18px; margin-bottom: 6px; }
+    .hero p { font-size: 13px; color: var(--muted); margin-bottom: 16px; max-width: 520px; }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      max-width: 400px;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #4ade80, #22c55e);
+      color: #061008;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: default;
+      text-align: center;
+    }
+    .btn-row { display: flex; gap: 8px; margin-top: 10px; max-width: 400px; }
+    .btn-ghost {
+      flex: 1;
+      padding: 9px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #121a16;
+      color: var(--muted);
+      font: inherit;
+      font-size: 12px;
+    }
+    .cards { display: grid; gap: 10px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      cursor: default;
+    }
+    .card strong { display: block; font-size: 14px; margin-bottom: 4px; }
+    .card span { font-size: 11px; color: var(--muted); }
+    .card.hero-btn {
+      background: linear-gradient(135deg, #1a3d28, #141c18);
+      border-color: #2d5a3d;
+    }
+    .card.hero-btn strong { color: var(--accent); }
+
+    .page { display: none; }
+    .page.visible { display: block; }
+
+    .overlay-demo {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, #0a120e, #101a14);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+    .overlay-demo .ring {
+      width: 120px; height: 120px;
+      border: 2px solid rgba(74,222,128,.4);
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .overlay-demo h3 { font-size: 22px; margin-bottom: 8px; }
+    .overlay-demo p { color: var(--muted); font-size: 14px; }
+
+    .progress-foot {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .progress-bar {
+      height: 6px;
+      background: #1a2420;
+      border-radius: 3px;
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+    .progress-bar span {
+      display: block; height: 100%; width: 62%;
+      background: linear-gradient(90deg, #22c55e, #86efac);
+      border-radius: 3px;
+    }
+    .progress-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px;
+      color: var(--dim);
+    }
+    .progress-labels em { color: var(--accent); font-style: normal; }
+
+    @media (max-width: 800px) {
+      .app { grid-template-columns: 1fr; margin: 12px; }
+      .sidebar { border-right: none; border-bottom: 1px solid var(--border); }
+      .nav { display: flex; flex-wrap: wrap; gap: 4px; }
+      .nav button { width: auto; }
+      .top-card { grid-template-columns: 1fr; }
+      .proc-box { text-align: left; }
+      .proc-bar, .proc-goal { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <strong>5s Tweaks</strong> — UI preview. Not the live app.
+    <a href="releases/latest">Download latest</a> · Portable (admin) or Setup
+  </div>
+
+  <div class="app" role="img" aria-label="5s Tweaks interface preview">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">5s</div>
+        <div>
+          <h1>5s Tweaks</h1>
+          <span>v10.1</span>
+        </div>
+      </div>
+      <p class="sidebar-note">Run as administrator when you apply tweaks.</p>
+      <p class="menu-label">Menu</p>
+      <ul class="nav" id="nav">
+        <li><button type="button" class="active" data-page="home">Home</button></li>
+        <li><button type="button" data-page="process">Lower processes</button></li>
+        <li><button type="button" data-page="memory">Memory</button></li>
+        <li><button type="button" data-page="cpu">CPU park</button></li>
+        <li><button type="button" data-page="disk">Disk clean</button></li>
+        <li><button type="button" data-page="gaming">Gaming</button></li>
+        <li><button type="button" data-page="gpu">GPU</button></li>
+        <li><button type="button" data-page="network">Network</button></li>
+      </ul>
+      <div class="sidebar-foot">
+        <button type="button" disabled>Scan PC</button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <div class="top-card">
+        <div>
+          <div class="badges">
+            <span class="badge">Desktop</span>
+            <span class="badge ok">Health: Good</span>
+          </div>
+          <p class="live">Scan done — load the recommended build, then apply as admin.</p>
+          <p class="explain">After a cold reboot, check Task Manager with only Brave open. Aim for the low teens to mid‑30s processes.</p>
+        </div>
+        <div class="proc-box">
+          <div class="label">Processes</div>
+          <div class="proc-num">47</div>
+          <div class="proc-bar"><span></span></div>
+          <p class="proc-goal">Target ~12–35 idle after FULL OPTI + reboot</p>
+        </div>
+      </div>
+
+      <h2 class="page-title" id="pageTitle">Home</h2>
+      <p class="page-hint" id="pageHint">Scan → load recommended build → apply (UAC Yes) → restart</p>
+
+      <div class="page visible" data-panel="home">
+        <div class="hero">
+          <h2>Recommended build</h2>
+          <p>TRANSCEND v20 — removes Office, Edge, Copilot &amp; bloat. Temp and logs get cleaned every time you open the app.</p>
+          <div class="btn-primary">Load recommended build</div>
+          <div class="btn-row">
+            <div class="btn-ghost">Lighter pack only</div>
+            <div class="btn-ghost">Process scan</div>
+          </div>
+        </div>
+        <div class="cards">
+          <div class="card"><strong>PRO Fortnite</strong><span>Competitive · latency · DVR off</span></div>
+          <div class="card"><strong>PRO FiveM</strong><span>Session guard · low overhead while playing</span></div>
+        </div>
+      </div>
+
+      <div class="page" data-panel="process">
+        <div class="cards">
+          <div class="card hero-btn"><strong>UNDER 10 QUEST</strong><span>Lowest process count — cold reboot required</span></div>
+          <div class="card"><strong>OMNISCIENT trim</strong><span>Intel audit + kill bloat + deep services</span></div>
+          <div class="card"><strong>Process scan</strong><span>See what’s useful vs what’s junk</span></div>
+        </div>
+      </div>
+
+      <div class="page" data-panel="memory">
+        <div class="cards">
+          <div class="card hero-btn"><strong>Flush RAM now</strong><span>Standby list + working set — instant</span></div>
+          <div class="card"><strong>Clear standby only</strong><span>Quick pass, no reboot</span></div>
+        </div>
+      </div>
+
+      <div class="page" data-panel="cpu">
+        <div class="cards">
+          <div class="card hero-btn"><strong>Unpark CPU — gaming</strong><span>All cores ready for max FPS</span></div>
+          <div class="card"><strong>Park CPU — quiet</strong><span>For browsing on battery, not gaming</span></div>
+        </div>
+      </div>
+
+      <div class="page" data-panel="disk">
+        <div class="cards">
+          <div class="card hero-btn"><strong>5s insane disk clean</strong><span>Temp, caches, logs, recycle bin</span></div>
+          <div class="card"><strong>Windows Disk Cleanup</strong><span>Opens cleanmgr for component store</span></div>
+        </div>
+      </div>
+
+      <div class="page" data-panel="gaming">
+        <div class="cards">
+          <div class="card"><strong>PRO Valorant</strong><span>Low latency + MMCSS</span></div>
+          <div class="card"><strong>PRO Apex</strong><span>Battle royale tuning</span></div>
+          <div class="card"><strong>PRO CS2</strong><span>Counter-Strike 2</span></div>
+        </div>
+      </div>
+
+      <div class="page" data-panel="gpu">
+        <div class="cards">
+          <div class="card hero-btn"><strong>Intel GPU guide</strong><span>2 screenshots — HD panel + Command Center</span></div>
+          <div class="card hero-btn"><strong>AMD GPU guide</strong><span>3 screenshots — Advanced, Features, Display</span></div>
+          <div class="card hero-btn"><strong>AMD TWEAKS</strong><span>Registry tessellation + ULPS off</span></div>
+          <div class="card"><strong>NVIDIA tips</strong><span>Control panel walkthrough</span></div>
+          <div class="card"><strong>Desktop MAX boost</strong><span>Ultimate performance + responsiveness</span></div>
+        </div>
+      </div>
+
+      <div class="page" data-panel="network">
+        <div class="cards">
+          <div class="card hero-btn"><strong>FLAT ZERO network</strong><span>Wi‑Fi + Ethernet low latency profile</span></div>
+        </div>
+      </div>
+
+      <div class="overlay-demo">
+        <div class="ring">67%</div>
+        <h3>Tweaking your computer</h3>
+        <p>Lowering background processes…</p>
+      </div>
+
+      <div class="progress-foot">
+        <div class="progress-bar"><span></span></div>
+        <div class="progress-labels">
+          <span>5s Tweaks ready</span>
+          <em>Tweaking your PC…</em>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+    const hints = {
+      home: ["Home", "Scan → load recommended build → apply (UAC Yes) → restart"],
+      process: ["Lower processes", "UNDER 10 QUEST + OMNISCIENT — cold reboot after apply"],
+      memory: ["Memory", "Flush standby RAM — instant, no reboot"],
+      cpu: ["CPU park", "Unpark for gaming · park for quiet browsing"],
+      disk: ["Disk clean", "5s insane clean or Windows Disk Cleanup"],
+      gaming: ["Gaming", "PRO packs: Fortnite, FiveM, Valorant, Apex, CS2, COD, Roblox"],
+      gpu: ["GPU", "NVIDIA guide · desktop / laptop MAX boost"],
+      network: ["Network", "FLAT ZERO = Wi‑Fi + Ethernet latency profile"]
+    };
+    const nav = document.getElementById("nav");
+    const pages = document.querySelectorAll(".page");
+    const title = document.getElementById("pageTitle");
+    const hint = document.getElementById("pageHint");
+
+    nav.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-page]");
+      if (!btn) return;
+      const page = btn.dataset.page;
+      nav.querySelectorAll("button").forEach(b => b.classList.toggle("active", b === btn));
+      pages.forEach(p => p.classList.toggle("visible", p.dataset.panel === page));
+      const [t, h] = hints[page] || ["5s Tweaks", ""];
+      title.textContent = t;
+      hint.textContent = h;
+    });
+  </script>
+</body>
+</html>

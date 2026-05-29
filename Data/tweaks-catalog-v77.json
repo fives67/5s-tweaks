@@ -1,0 +1,34 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-v21-pack",
+      "name": "5s TRANSCEND v21",
+      "plainEnglish": "Big stack: v20 debloat, ESPORTS network, memory guard at 65%, CPU park OMEGA.",
+      "category": "Performance",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-nvidia-driver-upgrade-pack",
+      "name": "NVIDIA driver upgrade",
+      "plainEnglish": "Detects YOUR NVIDIA GPU on this PC and launches NVCleanstall clean install (bundled) or official download.",
+      "category": "GPU",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-ultimate-gaming-pack",
+      "name": "Ultimate gaming stack",
+      "plainEnglish": "Gaming focus + ESPORTS network + CPU park OMEGA + memory guard — one shot for ranked play.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

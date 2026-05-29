@@ -1,0 +1,37 @@
+{
+  "note": "High-impact packs Full Opti pulls in through TRANSCEND + harm filter",
+  "tierS": [
+    "5s-transcend-pack",
+    "5s-microsoft-purge-pack",
+    "5s-defender-off-max-pack",
+    "5s-tamper-bypass-pack",
+    "5s-under-50-real-pack",
+    "5s-process-omniscient-pack",
+    "5s-service-baseline-enforce-pack",
+    "5s-ethernet-omega-pack",
+    "5s-ethernet-zero-ping-pack",
+    "5s-hp-oem-trim-pack"
+  ],
+  "tierA": [
+    "5s-network-ultra-pack",
+    "5s-latency-pack",
+    "5s-mouse-keyboard-pack",
+    "5s-cpu-park-gaming-pack",
+    "game-mode-enable",
+    "hags-enable",
+    "timer-resolution-high",
+    "disable-game-dvr-full",
+    "5s-fivem-ultimate-safe-pack",
+    "5s-svchost-omega-pack",
+    "5s-null-process-trim-pack",
+    "5s-background-nuke-pack"
+  ],
+  "biosAllDevices": [
+    "Enable XMP or EXPO (RAM rated speed)",
+    "Above 4G Decoding + Re-Size BAR for modern GPU",
+    "Disable hybrid/iGPU-only on gaming laptops — use discrete GPU",
+    "Fast Boot: off while tuning, then on if stable",
+    "Disable Wake-on-LAN if unused",
+    "HP: ESC → F10 — see bios-hp-master.json in Data folder"
+  ]
+}

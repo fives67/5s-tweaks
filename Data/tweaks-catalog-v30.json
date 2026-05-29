@@ -1,0 +1,37 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-elite-55-pack",
+      "name": "5s Process ELITE 55",
+      "plainEnglish": "Extreme SvcHost merge, shell trim (Search/Widgets off), all service packs — aim ~55-75 idle, ~95-115 with Discord+Cursor.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-svchost-extreme-pack",
+      "name": "5s SvcHost EXTREME merge",
+      "plainEnglish": "Maximum svchost grouping — biggest reboot process drop.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-shell-nuke-pack",
+      "name": "5s Shell nuke",
+      "plainEnglish": "Disable Search, Widgets, Copilot, Game Bar shell processes.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

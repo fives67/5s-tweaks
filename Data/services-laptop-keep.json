@@ -1,0 +1,11 @@
+[
+  "RpcSs", "RpcEptMapper", "DcomLaunch", "LSM", "SamSs", "EventLog", "Dhcp", "Dnscache",
+  "BFE", "mpssvc", "Themes", "UserManager", "ProfSvc", "Power", "StateRepository", "Winmgmt",
+  "Schedule", "LanmanWorkstation", "NSI", "Audiosrv", "AudioSrv", "WinDefend", "WdNisSvc",
+  "SecurityHealthService", "CryptSvc", "TrustedInstaller", "WlanSvc", "Wcmsvc", "DusmSvc",
+  "NlaSvc", "iphlpsvc", "netprofm", "BrokerInfrastructure", "PlugPlay", "CoreMessagingRegistrar",
+  "SystemEventsBroker", "DispBrokerDesktopSvc", "AppXSvc", "ShellHWDetection", "DsmSvc",
+  "FontCache", "lmhosts", "NcbService", "TextInputManagementService", "cbdhsvc", "camsvc",
+  "hidserv", "BthHFSrv", "bthserv", "DeviceInstall", "UsoSvc", "StorSvc", "nsi", "KeyIso",
+  "EFS", "gpsvc", "IKEEXT", "PolicyAgent", "SessionEnv"
+]

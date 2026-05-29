@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-ultimate-gaming-pack",
+      "name": "5s Ultimate — best for your PC",
+      "plainEnglish": "Auto-picks network, GPU, gaming, power, and process trim for your scanned hardware. Reboot after apply.",
+      "category": "Gaming",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-network-ultra-pack",
+      "name": "5s Network ULTRA",
+      "plainEnglish": "Maximum latency pack: TCP, Nagle, DNS, QoS, adapter tuning. Lowers ping — not literal 0ms.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "CompetitiveNetwork": true }
+    }
+  ]
+}

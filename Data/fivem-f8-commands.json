@@ -1,0 +1,46 @@
+{
+  "title": "FiveM F8 console — max performance",
+  "sections": [
+    {
+      "name": "Display / reticle",
+      "commands": [
+        { "cmd": "profile_reticulesize -10", "note": "Removes in-game reticle (crosshair overlay)" },
+        { "cmd": "profile_reticulesize 0", "note": "Restores reticle" },
+        { "cmd": "profile_gamma 35", "note": "Brightness tweak (adjust 30-40 to taste)" },
+        { "cmd": "profile_MouseOnFootscale -49", "note": "Mouse scale on foot — RZ servers trick" }
+      ]
+    },
+    {
+      "name": "FPS cap (beta channel trick)",
+      "commands": [
+        { "cmd": "game_useSynchronousAudio true", "note": "Uncap ~187 FPS — set FiveM to Beta, run command, switch back to Release" }
+      ]
+    },
+    {
+      "name": "Useful binds",
+      "commands": [
+        { "cmd": "bind keyboard F1 \"disconnect\"", "note": "Disconnect to menu" },
+        { "cmd": "bind keyboard F2 \"quit\"", "note": "Quit game" },
+        { "cmd": "clear", "note": "Clears F8 console text" }
+      ]
+    },
+    {
+      "name": "RZ auto-heal bind examples",
+      "commands": [
+        { "cmd": "bind keyboard w \"a\"", "note": "Example — server-specific" },
+        { "cmd": "bind keyboard w \"h\"", "note": "Auto heal on some RZ servers" }
+      ]
+    },
+    {
+      "name": "Other bind letters",
+      "commands": [
+        { "cmd": "bind keyboard KEY \" \"", "note": "Space command" },
+        { "cmd": "bind keyboard KEY \"th\"", "note": "" },
+        { "cmd": "bind keyboard KEY \"pb\"", "note": "Piggyback" },
+        { "cmd": "bind keyboard KEY \"piggyback\"", "note": "" },
+        { "cmd": "bind keyboard KEY \"a\"", "note": "" },
+        { "cmd": "bind keyboard KEY \"h\"", "note": "" }
+      ]
+    }
+  ]
+}

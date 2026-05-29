@@ -1,0 +1,48 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-laptop-desktop-feel-pack",
+      "name": "5s Laptop → Desktop feel",
+      "plainEnglish": "High Performance on AC, CPU unpark, USB/PCIe latency, power throttling off — laptop plugged in feels like a desktop.",
+      "category": "Power",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-desktop-max-pack",
+      "name": "5s Desktop MAX boost",
+      "plainEnglish": "Ultimate performance plan, CPU unpark, RAM trim, max MMCSS — big desktop upgrade feel.",
+      "category": "Power",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": false,
+      "profiles": {}
+    },
+    {
+      "id": "5s-device-adaptive-max-pack",
+      "name": "5s Device adaptive MAX",
+      "plainEnglish": "Auto-picks laptop-desktop or desktop-max based on your scan.",
+      "category": "Power",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "timer-resolution-high",
+      "name": "High timer resolution",
+      "plainEnglish": "Lower input latency via system timer tuning.",
+      "category": "Input",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "tweaks": [
+    {
+      "id": "gta-settings-auto-apply",
+      "name": "GTA V — auto performance settings (FiveM)",
+      "description": "Patches Documents\\Rockstar Games\\GTA V\\settings.xml for your RAM/GPU tier. Close FiveM/GTA first. Backup saved automatically.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "fivem-ultimate-pack",
+      "name": "FiveM ULTIMATE (Windows + GTA + tools)",
+      "description": "MAX Windows tweaks + auto GTA settings.xml + FiveM MAX pack. Use FiveM FPS guide for remaining in-game sliders.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "impact": ["FPS", "Latency", "RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

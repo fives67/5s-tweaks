@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-100-pack",
+      "name": "5s Process ULTRA — under 100 target",
+      "plainEnglish": "SvcHost mega + ultra services + background kill + scheduled tasks — goal under 100 processes after reboot.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-adaptive-full-opti-pack",
+      "name": "5s Adaptive FULL OPTI",
+      "plainEnglish": "Full device opti that changes steps for your Windows build, Win10/11, RAM, laptop vs desktop, and GPU.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

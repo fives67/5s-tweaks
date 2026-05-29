@@ -1,0 +1,15 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-edge-disable-pack",
+      "name": "5s Disable Edge (use Brave)",
+      "plainEnglish": "Turns off Edge startup, updates, and background. Sets Brave as default. Does NOT uninstall Edge (Windows-safe).",
+      "category": "Apps",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

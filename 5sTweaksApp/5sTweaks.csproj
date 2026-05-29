@@ -1,0 +1,109 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>5sTweaks</AssemblyName>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x64</PlatformTarget>
+    <Version>10.1.0</Version>
+    <AssemblyVersion>10.1.0.0</AssemblyVersion>
+    <FileVersion>10.1.0.0</FileVersion>
+    <InformationalVersion>10.1.0</InformationalVersion>
+    <Company>5s</Company>
+    <Product>5s Opti</Product>
+    <Description>5s Opti — Windows gaming PC tuner (open source)</Description>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <Target Name="BuildGResources" BeforeTargets="BeforeBuild">
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildThisFileDirectory)..\scripts\Build-GResources.ps1&quot;" />
+  </Target>
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="5sTweaksSetup\**" />
+    <None Remove="5sTweaksSetup\**" />
+    <EmbeddedResource Remove="5sTweaksSetup\**" />
+    <Content Remove="5sTweaksSetup\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Assets\GpuGuides\**\*" Link="Assets\GpuGuides\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="..\Assets\GpuGuides\*.png" Link="Assets\GpuGuides\%(Filename)%(Extension)" LogicalName="Assets/GpuGuides/%(Filename)%(Extension)" />
+    <None Include="..\Data\**\*" Link="Data\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\Modules\**\*" Link="Modules\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\version.json" Link="version.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Remove="windows\startuploadingwindow.baml" />
+    <None Remove="windows\nvidiaguidewindow.baml" />
+    <None Remove="windows\tutorialtextwindow.baml" />
+    <None Remove="windows\processauditwindow.baml" />
+    <None Remove="themes\unrealchrome.baml" />
+    <None Remove="themes\aliveui.baml" />
+    <None Remove="windows\restartpromptwindow.baml" />
+    <None Remove="windows\safetyconsentwindow.baml" />
+    <None Remove="windows\fivemguidewindow.baml" />
+    <None Remove="assets\app.ico" />
+    <None Remove="themes\scrollbars.baml" />
+    <None Remove="assets\nvidia-3d-settings-guide.png" />
+    <None Remove="windows\tweakedsuccessoverlay.baml" />
+    <None Remove="themes\colors.baml" />
+    <None Remove="themes\controls.baml" />
+    <None Remove="windows\readyforrestartwindow.baml" />
+    <None Remove="windows\applyconfirmwindow.baml" />
+    <None Remove="mainwindow.baml" />
+    <None Remove="windows\braveguidewindow.baml" />
+    <None Remove="windows\appkeeplistwindow.baml" />
+    <None Remove="windows\appliedtweakswindow.baml" />
+    <None Remove="themes\colorslight.baml" />
+    <None Remove="windows\nvcleanstallguidewindow.baml" />
+    <None Remove="windows\applycinematicoverlay.baml" />
+    <None Remove="windows\servicesfixwindow.baml" />
+    <None Remove="app.baml" />
+    <None Remove="windows\biosguidewindow.baml" />
+    <None Remove="windows\reviewappspickerwindow.baml" />
+    <None Remove="S5Tweaks.PortablePayload.portable-payload.zip" />
+    <EmbeddedResource Include="windows\startuploadingwindow.baml" LogicalName="windows/startuploadingwindow.baml" />
+    <EmbeddedResource Include="windows\nvidiaguidewindow.baml" LogicalName="windows/nvidiaguidewindow.baml" />
+    <EmbeddedResource Include="windows\tutorialtextwindow.baml" LogicalName="windows/tutorialtextwindow.baml" />
+    <EmbeddedResource Include="windows\processauditwindow.baml" LogicalName="windows/processauditwindow.baml" />
+    <EmbeddedResource Include="themes\unrealchrome.baml" LogicalName="themes/unrealchrome.baml" />
+    <EmbeddedResource Include="themes\aliveui.baml" LogicalName="themes/aliveui.baml" />
+    <EmbeddedResource Include="windows\restartpromptwindow.baml" LogicalName="windows/restartpromptwindow.baml" />
+    <EmbeddedResource Include="windows\safetyconsentwindow.baml" LogicalName="windows/safetyconsentwindow.baml" />
+    <EmbeddedResource Include="windows\fivemguidewindow.baml" LogicalName="windows/fivemguidewindow.baml" />
+    <EmbeddedResource Include="assets\app.ico" LogicalName="assets/app.ico" />
+    <EmbeddedResource Include="themes\scrollbars.baml" LogicalName="themes/scrollbars.baml" />
+    <EmbeddedResource Include="assets\nvidia-3d-settings-guide.png" LogicalName="assets/nvidia-3d-settings-guide.png" />
+    <EmbeddedResource Include="windows\tweakedsuccessoverlay.baml" LogicalName="windows/tweakedsuccessoverlay.baml" />
+    <EmbeddedResource Include="themes\colors.baml" LogicalName="themes/colors.baml" />
+    <EmbeddedResource Include="themes\controls.baml" LogicalName="themes/controls.baml" />
+    <EmbeddedResource Include="windows\readyforrestartwindow.baml" LogicalName="windows/readyforrestartwindow.baml" />
+    <EmbeddedResource Include="windows\applyconfirmwindow.baml" LogicalName="windows/applyconfirmwindow.baml" />
+    <EmbeddedResource Include="mainwindow.baml" LogicalName="mainwindow.baml" />
+    <EmbeddedResource Include="windows\braveguidewindow.baml" LogicalName="windows/braveguidewindow.baml" />
+    <EmbeddedResource Include="windows\appkeeplistwindow.baml" LogicalName="windows/appkeeplistwindow.baml" />
+    <EmbeddedResource Include="windows\appliedtweakswindow.baml" LogicalName="windows/appliedtweakswindow.baml" />
+    <EmbeddedResource Include="themes\colorslight.baml" LogicalName="themes/colorslight.baml" />
+    <EmbeddedResource Include="windows\nvcleanstallguidewindow.baml" LogicalName="windows/nvcleanstallguidewindow.baml" />
+    <EmbeddedResource Include="windows\applycinematicoverlay.baml" LogicalName="windows/applycinematicoverlay.baml" />
+    <EmbeddedResource Include="windows\servicesfixwindow.baml" LogicalName="windows/servicesfixwindow.baml" />
+    <EmbeddedResource Include="app.baml" LogicalName="app.baml" />
+    <EmbeddedResource Include="windows\biosguidewindow.baml" LogicalName="windows/biosguidewindow.baml" />
+    <EmbeddedResource Include="windows\reviewappspickerwindow.baml" LogicalName="windows/reviewappspickerwindow.baml" />
+    <EmbeddedResource Include="S5Tweaks.PortablePayload.portable-payload.zip" LogicalName="S5Tweaks.PortablePayload.portable-payload.zip" />
+    <EmbeddedResource Include="5sTweaks.g.resources" LogicalName="5sTweaks.g.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,24 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v14 OMEGA",
+      "plainEnglish": "Peak build: OMEGA native (kill+RAM trim+TCP), BLOAT ANNIHILATOR v3, Sentinel every 3m, Daily Renew 3x/day, lowest processes.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-native-omega-pack",
+      "name": "Native OMEGA engine",
+      "plainEnglish": "5s-engine.exe OMEGA: TCP tune + 20-pass bloat kill + working-set trim. Instant process drop.",
+      "category": "Processes",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

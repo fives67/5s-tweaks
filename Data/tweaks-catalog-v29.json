@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-70-pack",
+      "name": "5s Process ELITE 70",
+      "plainEnglish": "Maximum safe trim — aim ~70 idle after reboot, under 90 with Discord/Cursor/Brave.",
+      "category": "Processes",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-brand-new-pack",
+      "name": "5s Brand-new PC feel",
+      "plainEnglish": "Visual performance, no clutter, temp clean, snappy menus — PC feels fresh.",
+      "category": "System",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

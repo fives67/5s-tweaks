@@ -1,0 +1,15 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-tamper-bypass-pack",
+      "name": "5s Tamper bypass (no Defender app)",
+      "plainEnglish": "Disables Tamper Protection via registry + cmdlet — you do NOT need to open Windows Security.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

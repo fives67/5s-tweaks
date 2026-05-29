@@ -1,0 +1,100 @@
+{
+  "tweaks": [
+    {
+      "id": "summerhouse-latency-pack",
+      "name": "SummerHouse — latency & input",
+      "plainEnglish": "Your latency/input regs: network throttle off, input delay, mouse/keyboard, lowest hex latency.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "CompetitiveNetwork": true }
+    },
+    {
+      "id": "summerhouse-system-pack",
+      "name": "SummerHouse — system & services",
+      "plainEnglish": "Optimize Windows settings, disable extra services, telemetry, Xbox, background apps, maps.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "impact": ["RAM", "CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "MaxDebloat": true }
+    },
+    {
+      "id": "summerhouse-power-pack",
+      "name": "SummerHouse — responsiveness",
+      "plainEnglish": "Boost PC responsiveness regs + High performance power plan. Does NOT unpark all cores (avoids 100% CPU).",
+      "category": "Power",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "summerhouse-fivem-pack",
+      "name": "SummerHouse — FiveM full",
+      "plainEnglish": "Latency + safe NVIDIA + FiveM quiet-insane + GTA settings with YOUR GPU name.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "summerhouse-nvidia-safe-pack",
+      "name": "NVIDIA safe registry",
+      "plainEnglish": "SILK unhide + safe keys only — NOT the full nvidia.bat (that can spike CPU). Use NVIDIA Guide for Control Panel.",
+      "category": "GPU",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "summerhouse-mouse-keyboard-pack",
+      "name": "SummerHouse — mouse & keyboard",
+      "plainEnglish": "MarkC mouse fix + keyboard/mouse registry tweaks.",
+      "category": "Input",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": [],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "cpu-idle-fix-pack",
+      "name": "CPU stuck at 100% — fix",
+      "plainEnglish": "Re-enables processor idle (C-states) so CPU is not pegged at 100% when idle. Use if tweaks made CPU max out.",
+      "category": "Power",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": ["CPU"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "nvidia-driver-check-pack",
+      "name": "NVIDIA driver update",
+      "plainEnglish": "Opens official NVIDIA download for your GPU. Does not auto-install wrong driver.",
+      "category": "GPU",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "impact": [],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-network-turbo-pack",
+      "name": "Network TURBO",
+      "plainEnglish": "ESPORTS stack plus DNS, bufferbloat, and gaming MMCSS — best stable low latency on your line.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-laptop-whisper-runtime-pack",
+      "name": "Laptop whisper runtime",
+      "plainEnglish": "Memory guard at 65%, silent fan profile, quiet CPU park — stays cool and quiet after you close apps (plug in for games).",
+      "category": "Performance",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": false,
+      "laptop": true
+    },
+    {
+      "id": "5s-system-polish-pack",
+      "name": "System polish",
+      "plainEnglish": "Visual perf, startup trim, session cleanup, feel prime — everyday snappy PC without another debloat pass.",
+      "category": "Performance",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

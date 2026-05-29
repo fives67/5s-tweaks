@@ -1,0 +1,77 @@
+{
+  "product": "5s Tweaks",
+  "presets": [
+    {
+      "name": "Roblox",
+      "description": "Latency + Game Mode + DVR off + MMCSS + safe debloat. Does not modify Roblox files.",
+      "tweakIds": [
+        "game-mode-enable",
+        "game-dvr-disable",
+        "game-bar-disable",
+        "fullscreen-optimizations-disable",
+        "mmcss-system-responsiveness-zero",
+        "mmcss-games-scheduling-high",
+        "network-tcp-nodelay",
+        "network-tcp-ack-frequency",
+        "debloat-kill-processes",
+        "disable-background-apps",
+        "power-throttling-off",
+        "game-roblox-priority-hint"
+      ]
+    },
+    {
+      "name": "FiveM",
+      "description": "GTA V multiplayer: network pack, Game Mode, DVR off, HAGS, foreground priority hints.",
+      "tweakIds": [
+        "game-mode-enable",
+        "game-dvr-disable",
+        "hags-enable",
+        "fullscreen-optimizations-disable",
+        "mmcss-system-responsiveness-zero",
+        "mmcss-games-gpu-priority",
+        "network-disable-nagle-interfaces",
+        "network-autotuning-disabled",
+        "network-qos-disable",
+        "power-ultimate-desktop",
+        "game-fivem-network-pack"
+      ]
+    },
+    {
+      "name": "Call of Duty",
+      "description": "Competitive FPS: low latency network, Game DVR off, MMCSS, mouse precision off, notifications off.",
+      "tweakIds": [
+        "game-mode-enable",
+        "game-dvr-disable",
+        "game-bar-disable",
+        "fullscreen-optimizations-disable",
+        "mmcss-system-responsiveness-zero",
+        "mmcss-network-throttle-off",
+        "network-tcp-nodelay",
+        "network-tcp-ack-frequency",
+        "network-disable-nagle-interfaces",
+        "disable-pointer-precision",
+        "streamer-disable-notifications",
+        "game-cod-network-pack"
+      ]
+    },
+    {
+      "name": "Counter-Strike 2",
+      "description": "CS2 competitive: TCP tweaks, MMCSS, Game Mode, visual perf, background trim safe tier.",
+      "tweakIds": [
+        "game-mode-enable",
+        "game-dvr-disable",
+        "fullscreen-optimizations-disable",
+        "mmcss-system-responsiveness-zero",
+        "mmcss-games-scheduling-high",
+        "win32-priority-separation",
+        "network-tcp-nodelay",
+        "network-tcp-ack-frequency",
+        "network-interface-tcp-tweak",
+        "disable-pointer-precision",
+        "visual-performance-pack",
+        "background-trim-safe",
+        "game-cs2-low-latency-pack"
+      ]
+    }
+  ]
+}

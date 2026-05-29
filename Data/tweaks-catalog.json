@@ -1,0 +1,1852 @@
+{
+  "product": "5s Tweaks v1.1",
+  "version": "1.1",
+  "tweaks": [
+    {
+      "id": "restore-point",
+      "name": "Create system restore point",
+      "description": "Creates a Windows System Restore checkpoint before other tweaks run, so you can roll back registry and service changes if something misbehaves.",
+      "category": "System",
+      "risk": "Safe",
+      "impact": [
+        "Safety"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "debloat-appx-standard",
+      "name": "Remove bundled AppX bloat",
+      "description": "Uninstalls common preinstalled Microsoft Store apps (Xbox, Clipchamp, Bing apps, etc.) using the standard debloat list shipped with 5s Tweaks.",
+      "category": "Debloat",
+      "risk": "Moderate",
+      "impact": [
+        "RAM",
+        "UX",
+        "Storage"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "debloat-kill-processes",
+      "name": "Stop bloat background processes",
+      "description": "Force-stops non-essential user processes such as Teams, Widgets, Copilot helpers, and Game Bar hosts that consume RAM and CPU in the background.",
+      "category": "Debloat",
+      "risk": "Safe",
+      "impact": [
+        "RAM",
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "debloat-widgets-disable",
+      "name": "Disable News and Widgets",
+      "description": "Turns off the taskbar Widgets / News and Interests experience via policy and Explorer settings so fewer background feeds and web views load at login.",
+      "category": "Debloat",
+      "risk": "Safe",
+      "impact": [
+        "RAM",
+        "Privacy",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": true,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "debloat-copilot-taskbar-off",
+      "name": "Hide Copilot and disable policy",
+      "description": "Removes the Copilot taskbar button and applies enterprise policy to turn off Windows Copilot where supported on your build.",
+      "category": "Debloat",
+      "risk": "Safe",
+      "impact": [
+        "RAM",
+        "Privacy",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "debloat-startup-suggestions-off",
+      "name": "Disable startup app suggestions",
+      "description": "Blocks cloud-delivered consumer features and Start-menu suggestions so Windows stops promoting apps and games after updates.",
+      "category": "Debloat",
+      "risk": "Safe",
+      "impact": [
+        "Privacy",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "debloat-teams-uninstall",
+      "name": "Uninstall Microsoft Teams (classic)",
+      "description": "Runs the classic Teams updater uninstaller and removes leftover Teams folders from the user profile when the desktop client is present.",
+      "category": "Debloat",
+      "risk": "Moderate",
+      "impact": [
+        "RAM",
+        "Storage",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "services-safe-tier",
+      "name": "Disable safe-tier services",
+      "description": "Disables a hand-picked list of non-critical Windows services that are safe to stop on most gaming PCs while keeping networking and core system services intact.",
+      "category": "Services",
+      "risk": "Moderate",
+      "impact": [
+        "RAM",
+        "Boot",
+        "FPS"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "services-aggressive-tier",
+      "name": "Disable aggressive-tier services",
+      "description": "Disables additional services beyond the safe list for maximum background reduction; laptops skip Wi-Fi and search-sensitive entries automatically.",
+      "category": "Services",
+      "risk": "Advanced",
+      "impact": [
+        "RAM",
+        "Boot",
+        "Safety"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "service-sysmain-disable",
+      "name": "Disable SysMain (Superfetch)",
+      "description": "Stops the SysMain service to reduce idle disk and RAM churn; often helpful on SSD gaming rigs and quiet laptop profiles.",
+      "category": "Services",
+      "risk": "Moderate",
+      "impact": [
+        "RAM",
+        "Storage",
+        "Thermal"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": true,
+        "LaptopQuiet": true,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "game-mode-enable",
+      "name": "Enable Game Mode",
+      "description": "Turns on Windows Game Mode so the OS prioritizes your foreground game and suppresses some background update activity while playing.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "game-dvr-disable",
+      "name": "Disable Game DVR and capture",
+      "description": "Disables Xbox Game DVR background recording and capture hooks that add frame-time overhead and disk writes during gameplay.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "Storage"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "game-bar-disable",
+      "name": "Disable Xbox Game Bar UI",
+      "description": "Suppresses Game Bar startup panels and overlay integration so fewer Xbox services attach to full-screen games.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "hags-enable",
+      "name": "Enable Hardware-accelerated GPU scheduling",
+      "description": "Sets HwSchMode so supported GPUs can use hardware-accelerated scheduling, which often improves frame pacing on modern drivers.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "impact": [
+        "FPS",
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "fullscreen-optimizations-disable",
+      "name": "Disable fullscreen optimizations",
+      "description": "Forces honor-user fullscreen behavior in GameConfigStore so borderless and exclusive titles behave closer to true full-screen on competitive setups.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "impact": [
+        "FPS",
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "windowed-games-optimization",
+      "name": "Optimize windowed/borderless games",
+      "description": "Enables DirectX swap-effect upgrades and reinforces HAGS for smoother borderless and windowed gaming on Windows 11.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "impact": [
+        "FPS"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "mmcss-system-responsiveness",
+      "name": "MMCSS: favor foreground apps",
+      "description": "Lowers SystemResponsiveness so Multimedia Class Scheduler gives more CPU time to your active game instead of background tasks.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "impact": [
+        "FPS",
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "mmcss-network-throttle-off",
+      "name": "MMCSS: disable network throttling",
+      "description": "Sets NetworkThrottlingIndex to maximum so Windows does not artificially throttle network throughput during multimedia workloads.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "mmcss-games-scheduling-high",
+      "name": "MMCSS: high game scheduling",
+      "description": "Raises Games task scheduling category and SFIO priority so the scheduler treats games as time-critical workloads.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "impact": [
+        "FPS",
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "mmcss-games-gpu-priority",
+      "name": "MMCSS: high game GPU priority",
+      "description": "Boosts GPU and CPU priority values under the Games MMCSS task for better render-thread scheduling on busy systems.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "impact": [
+        "FPS"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "win32-priority-separation",
+      "name": "Win32 priority separation (gaming)",
+      "description": "Tunes Win32PrioritySeparation so foreground applications receive longer quantum slices, improving responsiveness in CPU-bound games.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "impact": [
+        "FPS",
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "vbs-disable",
+      "name": "Disable Virtualization-Based Security",
+      "description": "Turns off VBS via Device Guard policy to reduce hypervisor overhead; requires reboot and reduces some exploit protections.",
+      "category": "Advanced",
+      "risk": "Advanced",
+      "impact": [
+        "FPS",
+        "Safety"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "memory-integrity-disable",
+      "name": "Disable Memory Integrity (HVCI)",
+      "description": "Disables Hypervisor-enforced Code Integrity in policy; can improve compatibility and FPS on some rigs but weakens core isolation.",
+      "category": "Advanced",
+      "risk": "Advanced",
+      "impact": [
+        "FPS",
+        "Safety"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "wpbt-disable",
+      "name": "Disable WPBT execution",
+      "description": "Prevents Windows Platform Binary Table execution at boot, stopping some OEM bloatware from re-injecting itself after cleanups.",
+      "category": "System",
+      "risk": "Moderate",
+      "impact": [
+        "Boot",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "storage-sense-off",
+      "name": "Disable Storage Sense auto-cleanup",
+      "description": "Turns off automatic Storage Sense policies so background deletion of temp files does not compete with games or benchmarks.",
+      "category": "System",
+      "risk": "Safe",
+      "impact": [
+        "Storage",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "visual-performance-pack",
+      "name": "Visual performance pack",
+      "description": "Disables animations, transparency, and other DWM eye candy to lower compositor overhead and free GPU/CPU for games.",
+      "category": "System",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": true,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "disable-pointer-precision",
+      "name": "Disable mouse acceleration",
+      "description": "Turns off Enhance pointer precision so mouse input is 1:1, which competitive FPS players expect for consistent aim.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": [
+        "Latency",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-tcp-nodelay",
+      "name": "TCP NoDelay (global)",
+      "description": "Sets the global TCPNoDelay registry flag so Nagle algorithm is disabled for lower latency on small game packets.",
+      "category": "Network",
+      "risk": "Moderate",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-tcp-ack-frequency",
+      "name": "TCP ACK frequency (global)",
+      "description": "Forces immediate ACKs at the global TCP stack level to reduce buffering delay on interactive traffic.",
+      "category": "Network",
+      "risk": "Moderate",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-interface-tcp-tweak",
+      "name": "Per-interface TCP tweaks",
+      "description": "Applies TcpAckFrequency and TCPNoDelay on every active network interface GUID for consistent latency tuning across adapters.",
+      "category": "Network",
+      "risk": "Moderate",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-disable-lso-rsc",
+      "name": "Disable LSO and RSC on adapters",
+      "description": "Turns off Large Send Offload and Receive Segment Coalescing on physical adapters to reduce micro-stutter on some NIC drivers.",
+      "category": "Network",
+      "risk": "Moderate",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-autotuning-disabled",
+      "name": "Disable TCP autotuning and chimney",
+      "description": "Uses netsh to disable TCP autotuning and chimney offload for predictable behavior on competitive networks.",
+      "category": "Network",
+      "risk": "Moderate",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-qos-disable",
+      "name": "Disable QoS packet scheduler limit",
+      "description": "Sets NonBestEffortLimit to zero so Windows does not reserve 20% bandwidth for QoS on home networks.",
+      "category": "Network",
+      "risk": "Moderate",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-dns-cache-optimize",
+      "name": "Optimize DNS client cache TTL",
+      "description": "Extends successful DNS cache lifetime and shortens negative cache to reduce resolver chatter without hurting browsing.",
+      "category": "Network",
+      "risk": "Safe",
+      "impact": [
+        "Latency",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-disable-teredo",
+      "name": "Disable Teredo tunneling",
+      "description": "Disables Teredo via netsh to avoid extra tunnel interfaces and IPv6 transition overhead on IPv4-only game networks.",
+      "category": "Network",
+      "risk": "Safe",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "network-disable-nagle-interfaces",
+      "name": "Full network latency pack",
+      "description": "Applies the combined latency pack: TcpNoDelay, ACK tuning, adapter LSO/RSC off, CTCP, and related stack settings.",
+      "category": "Network",
+      "risk": "Moderate",
+      "impact": [
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": true,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "power-ultimate-desktop",
+      "name": "Ultimate Performance (desktop)",
+      "description": "Activates or duplicates the Ultimate Performance power plan and sets minimum processor state to 100% on AC power.",
+      "category": "Power",
+      "risk": "Moderate",
+      "impact": [
+        "FPS",
+        "Thermal"
+      ],
+      "desktop": true,
+      "laptop": false,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "power-high-laptop",
+      "name": "High Performance (laptop tuned)",
+      "description": "Sets High Performance plan with balanced AC/DC processor floors so laptops boost on wall power but save battery on DC.",
+      "category": "Power",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "Thermal"
+      ],
+      "desktop": false,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "power-balanced-quiet",
+      "name": "Balanced quiet power plan",
+      "description": "Selects Balanced plan with capped turbo behavior for cooler fans and longer battery life on portable systems.",
+      "category": "Power",
+      "risk": "Safe",
+      "impact": [
+        "Thermal",
+        "UX"
+      ],
+      "desktop": false,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": true,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "power-throttling-off",
+      "name": "Disable power throttling",
+      "description": "Sets PowerThrottlingOff so Windows stops throttling background and foreground CPU threads on supported builds.",
+      "category": "Power",
+      "risk": "Moderate",
+      "impact": [
+        "FPS",
+        "Latency"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "power-usb-selective-suspend-off",
+      "name": "Disable USB selective suspend",
+      "description": "Prevents USB devices (mice, DACs, controllers) from sleeping during gameplay due to selective suspend timeouts.",
+      "category": "Power",
+      "risk": "Safe",
+      "impact": [
+        "Latency",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "power-pci-aspm-off",
+      "name": "Disable PCIe ASPM",
+      "description": "Turns off PCI Express Active State Power Management on the active scheme to reduce latency on discrete GPUs and NVMe drives.",
+      "category": "Power",
+      "risk": "Moderate",
+      "impact": [
+        "Latency",
+        "FPS"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "thermal-quiet-fan-pack",
+      "name": "Quiet thermal / fan pack",
+      "description": "Applies balanced power, disables SysMain, and relaxes power throttling for cooler acoustics on laptops.",
+      "category": "Power",
+      "risk": "Safe",
+      "impact": [
+        "Thermal",
+        "UX"
+      ],
+      "desktop": false,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": true,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "telemetry-allow-off",
+      "name": "Set AllowTelemetry to minimum",
+      "description": "Forces telemetry collection policies to security-only / off levels via registry to reduce diagnostic uploads.",
+      "category": "Privacy",
+      "risk": "Safe",
+      "impact": [
+        "Privacy"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": true,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "telemetry-diagtrack-disable",
+      "name": "Disable DiagTrack services",
+      "description": "Stops Connected User Experiences and Diagnostics related services that phone home usage metrics in the background.",
+      "category": "Privacy",
+      "risk": "Moderate",
+      "impact": [
+        "Privacy",
+        "RAM"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "privacy-advertising-id-off",
+      "name": "Disable advertising ID",
+      "description": "Turns off the per-user advertising identifier used for targeted suggestions across Microsoft apps.",
+      "category": "Privacy",
+      "risk": "Safe",
+      "impact": [
+        "Privacy"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "privacy-cortana-off",
+      "name": "Disable Cortana",
+      "description": "Applies policy to disable Cortana search assistant and related web-backed features on the taskbar.",
+      "category": "Privacy",
+      "risk": "Safe",
+      "impact": [
+        "Privacy",
+        "RAM"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "privacy-activity-history-off",
+      "name": "Disable activity history upload",
+      "description": "Blocks publishing and uploading of activity history to Microsoft cloud timeline features.",
+      "category": "Privacy",
+      "risk": "Safe",
+      "impact": [
+        "Privacy"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "privacy-location-off",
+      "name": "Disable location services",
+      "description": "Disables Windows location access and scripting via policy for apps that do not need GPS or Wi-Fi positioning.",
+      "category": "Privacy",
+      "risk": "Moderate",
+      "impact": [
+        "Privacy"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "privacy-feedback-off",
+      "name": "Disable feedback notifications",
+      "description": "Stops periodic feedback prompts and sets SIUF frequency to zero so Windows does not nag for surveys.",
+      "category": "Privacy",
+      "risk": "Safe",
+      "impact": [
+        "Privacy",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "privacy-tailored-experiences-off",
+      "name": "Disable tailored experiences",
+      "description": "Turns off tailored experiences that use diagnostic data to personalize tips, ads, and feature suggestions.",
+      "category": "Privacy",
+      "risk": "Safe",
+      "impact": [
+        "Privacy"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "gpu-nvidia-tdr-delay",
+      "name": "NVIDIA TDR delay tweak",
+      "description": "Increases TdrDelay for NVIDIA GPUs to reduce driver timeout crashes and stutter under heavy DirectX loads.",
+      "category": "GPU",
+      "risk": "Moderate",
+      "impact": [
+        "FPS",
+        "Safety"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "gpu-disable-mpo",
+      "name": "Disable Multi-Plane Overlay (MPO)",
+      "description": "Sets DWM OverlayTestMode to disable MPO, which can fix stutter on some multi-monitor NVIDIA/AMD setups after reboot.",
+      "category": "GPU",
+      "risk": "Advanced",
+      "impact": [
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "gpu-amd-log-hints",
+      "name": "AMD driver tuning hints",
+      "description": "Logs recommended Radeon Software settings (Anti-Lag on, Chill off, performance filtering) when an AMD GPU is detected.",
+      "category": "GPU",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "gpu-intel-log-hints",
+      "name": "Intel Arc tuning hints",
+      "description": "Logs Intel Arc Control guidance for max performance power mode when an Intel discrete GPU is present.",
+      "category": "GPU",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": true,
+        "LaptopQuiet": true,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "gpu-nvidia-log-hints",
+      "name": "NVIDIA Control Panel hints",
+      "description": "Logs NVIDIA Control Panel recommendations (shader cache, low latency, max performance) when an NVIDIA GPU is detected.",
+      "category": "GPU",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "cleanup-temp-files",
+      "name": "Clean temporary files",
+      "description": "Deletes user and Windows temp folders plus Internet cache files to reclaim disk space before gaming sessions.",
+      "category": "Cleanup",
+      "risk": "Safe",
+      "impact": [
+        "Storage"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "cleanup-recycle-bin",
+      "name": "Empty Recycle Bin",
+      "description": "Permanently empties the Recycle Bin to free space on the system drive quickly.",
+      "category": "Cleanup",
+      "risk": "Safe",
+      "impact": [
+        "Storage"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "cleanup-delivery-optimization",
+      "name": "Clear Delivery Optimization cache",
+      "description": "Removes cached Delivery Optimization payloads that can grow large after Windows Update downloads.",
+      "category": "Cleanup",
+      "risk": "Safe",
+      "impact": [
+        "Storage"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "svchost-split-ram",
+      "name": "Group svchost processes (lower process count)",
+      "description": "Sets SvcHostSplitThresholdInKB above your RAM so Windows packs services into fewer svchost.exe instances — often drops dozens of background processes after REBOOT.",
+      "category": "System",
+      "risk": "Moderate",
+      "impact": [
+        "RAM",
+        "Boot"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "disable-background-apps",
+      "name": "Disable background apps",
+      "description": "Blocks Store apps from running in the background globally to save RAM and reduce idle CPU usage.",
+      "category": "System",
+      "risk": "Moderate",
+      "impact": [
+        "RAM",
+        "Privacy"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "disable-suggestions-settings",
+      "name": "Disable Settings suggestions",
+      "description": "Turns off suggested content inside the Settings app and related content-delivery subscriptions.",
+      "category": "Debloat",
+      "risk": "Safe",
+      "impact": [
+        "Privacy",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "explorer-show-extensions",
+      "name": "Show file extensions in Explorer",
+      "description": "Displays known file extensions in File Explorer so you can see .exe and script types at a glance\u2014useful for security-aware users.",
+      "category": "System",
+      "risk": "Safe",
+      "impact": [
+        "UX",
+        "Safety"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": true,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "advanced-edge-remove",
+      "name": "Remove Microsoft Edge (winget)",
+      "description": "Attempts to uninstall Microsoft Edge via winget; may fail on some builds and can break web-dependent Windows features.",
+      "category": "Advanced",
+      "risk": "Advanced",
+      "impact": [
+        "UX",
+        "Safety"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "advanced-onedrive-remove",
+      "name": "Uninstall OneDrive",
+      "description": "Runs OneDriveSetup /uninstall to remove the sync client; cloud files may stop syncing until reinstalled.",
+      "category": "Advanced",
+      "risk": "Advanced",
+      "impact": [
+        "Storage",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "advanced-disable-hibernation",
+      "name": "Disable hibernation",
+      "description": "Turns off hiberfil.sys via powercfg to reclaim disk space equal to installed RAM on desktops.",
+      "category": "Advanced",
+      "risk": "Moderate",
+      "impact": [
+        "Storage",
+        "Boot"
+      ],
+      "desktop": true,
+      "laptop": false,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "advanced-disable-fast-startup",
+      "name": "Disable Fast Startup",
+      "description": "Disables hybrid shutdown (Fast Startup) so cold boots and driver initialization behave more predictably for troubleshooting.",
+      "category": "Advanced",
+      "risk": "Moderate",
+      "impact": [
+        "Boot"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "advanced-disable-search-indexing",
+      "name": "Disable Windows Search indexing",
+      "description": "Stops the WSearch service to reduce idle disk usage; Start menu search may be slower until re-enabled.",
+      "category": "Advanced",
+      "risk": "Advanced",
+      "impact": [
+        "RAM",
+        "Storage",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": false,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "advanced-disable-xbox-services",
+      "name": "Disable Xbox background services",
+      "description": "Disables Xbox Live auth, game save, networking, and accessory services that run outside the Xbox app.",
+      "category": "Advanced",
+      "risk": "Moderate",
+      "impact": [
+        "RAM",
+        "FPS"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": false,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": true
+      }
+    },
+    {
+      "id": "gaming-disable-gamebar-presence",
+      "name": "Disable Game Bar presence",
+      "description": "Blocks the Xbox Game Callable UI background app entry to reduce overlay hooks during streaming and capture.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": [
+        "FPS",
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": true,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "power-display-never-dim-ac",
+      "name": "Never dim display on AC",
+      "description": "Sets monitor and standby timeouts to never on AC power so competitive and streaming sessions are not interrupted.",
+      "category": "Power",
+      "risk": "Safe",
+      "impact": [
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": true,
+        "LaptopPerformance": true,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": true,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "streamer-disable-notifications",
+      "name": "Disable toast notifications",
+      "description": "Turns off global toast and push notifications so alerts do not pop over fullscreen games or OBS captures.",
+      "category": "System",
+      "risk": "Safe",
+      "impact": [
+        "UX"
+      ],
+      "desktop": true,
+      "laptop": true,
+      "profiles": {
+        "DesktopMaxFPS": false,
+        "LaptopPerformance": false,
+        "LaptopQuiet": false,
+        "CompetitiveNetwork": false,
+        "Insane": false,
+        "Streamer": true,
+        "Competitive": false,
+        "MinimalWindows": false,
+        "MaxDebloat": false
+      }
+    },
+    {
+      "id": "visual-disable-transparency",
+      "name": "Disable transparency effects",
+      "description": "Turns off acrylic/transparency in Windows UI to save GPU compositor work on low-end PCs.",
+      "category": "Visual",
+      "risk": "Safe",
+      "impact": ["FPS", "UX"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true, "LaptopPerformance": true, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": true, "Streamer": false, "Competitive": true, "MinimalWindows": true, "MaxDebloat": false }
+    },
+    {
+      "id": "visual-disable-animations",
+      "name": "Disable window animations",
+      "description": "Disables minimize/maximize animations and related motion for snappier UI response.",
+      "category": "Visual",
+      "risk": "Safe",
+      "impact": ["FPS", "UX"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true, "LaptopPerformance": true, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": true, "Streamer": false, "Competitive": true, "MinimalWindows": true, "MaxDebloat": false }
+    },
+    {
+      "id": "startup-disable-delay",
+      "name": "Reduce startup delay",
+      "description": "Lowers Winlogon and shell startup delays so the desktop becomes usable faster after login.",
+      "category": "System",
+      "risk": "Moderate",
+      "impact": ["UX"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": true, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": false, "Streamer": false, "Competitive": false, "MinimalWindows": true, "MaxDebloat": true }
+    },
+    {
+      "id": "game-roblox-cpu-priority",
+      "name": "Roblox CPU priority hints",
+      "description": "Logs RobloxPlayerBeta priority guidance; sets Game DVR off companion keys. Does not modify game files.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": false, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": false, "Streamer": false, "Competitive": false, "MinimalWindows": false, "MaxDebloat": false }
+    },
+    {
+      "id": "game-fivem-network-pack",
+      "name": "FiveM network pack",
+      "description": "Applies TCP latency tweaks and disables Teredo; documented for FiveM/GTA V sessions.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": ["Network"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": false, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": false, "Streamer": false, "Competitive": false, "MinimalWindows": false, "MaxDebloat": false }
+    },
+    {
+      "id": "game-cod-competitive-pack",
+      "name": "Call of Duty competitive pack",
+      "description": "Pointer precision off, QoS limit removed, Game Bar presence reduced for fullscreen COD titles.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": ["FPS", "Network"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": false, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": false, "Streamer": false, "Competitive": true, "MinimalWindows": false, "MaxDebloat": false }
+    },
+    {
+      "id": "game-cs2-mmcss-pack",
+      "name": "CS2 MMCSS pack",
+      "description": "High MMCSS scheduling for Games task plus win32 priority separation tuned for Source 2.",
+      "category": "Gaming",
+      "risk": "Safe",
+      "impact": ["FPS"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": false, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": false, "Streamer": false, "Competitive": true, "MinimalWindows": false, "MaxDebloat": false }
+    },
+    {
+      "id": "service-print-spooler-disable",
+      "name": "Disable Print Spooler (if no printer)",
+      "description": "Stops the spooler service when you do not use printers—saves a small amount of RAM.",
+      "category": "Services",
+      "risk": "Moderate",
+      "impact": ["RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": false, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": false, "Streamer": false, "Competitive": false, "MinimalWindows": false, "MaxDebloat": true }
+    },
+    {
+      "id": "service-remote-registry-disable",
+      "name": "Disable Remote Registry",
+      "description": "Disables the Remote Registry service—safe on home PCs not managed by domain admins.",
+      "category": "Services",
+      "risk": "Safe",
+      "impact": ["Privacy", "RAM"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": false, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": false, "Streamer": false, "Competitive": false, "MinimalWindows": true, "MaxDebloat": true }
+    },
+    {
+      "id": "network-disable-ipv6-tunneling",
+      "name": "Disable IPv6 tunnel adapters",
+      "description": "Disables Teredo and 6to4 tunnel interfaces that can add latency on some ISPs.",
+      "category": "Network",
+      "risk": "Safe",
+      "impact": ["Network"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": false, "LaptopQuiet": false, "CompetitiveNetwork": true, "Insane": false, "Streamer": false, "Competitive": true, "MinimalWindows": false, "MaxDebloat": false }
+    },
+    {
+      "id": "privacy-disable-app-launch-tracking",
+      "name": "Disable app launch tracking",
+      "description": "Stops Windows from logging frequently launched apps for Start recommendations.",
+      "category": "Privacy",
+      "risk": "Safe",
+      "impact": ["Privacy"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": false, "LaptopPerformance": false, "LaptopQuiet": true, "CompetitiveNetwork": false, "Insane": false, "Streamer": false, "Competitive": false, "MinimalWindows": true, "MaxDebloat": false }
+    },
+    {
+      "id": "debloat-disable-onedrive-run",
+      "name": "Disable OneDrive startup run",
+      "description": "Removes OneDrive from Run key so it does not start with Explorer (does not uninstall OneDrive).",
+      "category": "Debloat",
+      "risk": "Safe",
+      "impact": ["RAM", "UX"],
+      "desktop": true,
+      "laptop": true,
+      "profiles": { "DesktopMaxFPS": true, "LaptopPerformance": true, "LaptopQuiet": false, "CompetitiveNetwork": false, "Insane": true, "Streamer": true, "Competitive": false, "MinimalWindows": true, "MaxDebloat": true }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-pro-fivem-max-pack",
+      "name": "5s PRO FiveM MAX",
+      "plainEnglish": "Summer latency + system + cleanup + FiveM + network + GTA settings + NVIDIA safe clean. Open FiveM guide for F8 commands.",
+      "category": "Gaming",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-nvidia-cleaner-pack",
+      "name": "5s NVIDIA safe cleaner",
+      "plainEnglish": "Clears DX/GL shader caches only — does not uninstall drivers. Use NVCleanstall guide for full reinstall.",
+      "category": "GPU",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-summer-latency-pack",
+      "name": "5s Summer latency pack",
+      "plainEnglish": "Free latency tweaks — network throttling off, input delay, mouse/keyboard.",
+      "category": "Network",
+      "risk": "Moderate",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    },
+    {
+      "id": "5s-summer-system-pack",
+      "name": "5s Summer Windows performance",
+      "plainEnglish": "Windows performance + cleanup inline when .reg packs not installed.",
+      "category": "System",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

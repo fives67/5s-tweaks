@@ -1,0 +1,15 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-full-device-opti-pack",
+      "name": "5s FULL OPTI — this device",
+      "plainEnglish": "One apply: remove Xbox/Copilot/Paint/bloat, kill background apps, Edge off, process 50, network ULTRA, GPU+gaming for your scanned PC. Reboot after.",
+      "category": "System",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

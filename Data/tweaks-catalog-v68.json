@@ -1,0 +1,24 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-transcend-pack",
+      "name": "5s TRANSCEND v18",
+      "plainEnglish": "Peak build with consent-first safety: insane performance, FLAT ZERO network, fewer processes — Outlook and keep list always safe.",
+      "category": "Performance",
+      "risk": "Moderate",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true
+    },
+    {
+      "id": "5s-unstoppable-feel-pack",
+      "name": "5s Unstoppable feel",
+      "plainEnglish": "Maximum responsiveness: timer, MMCSS, Game Mode, input latency, FLAT ZERO network — no app removal.",
+      "category": "Performance",
+      "risk": "Safe",
+      "requiresReboot": false,
+      "desktop": true,
+      "laptop": true
+    }
+  ]
+}

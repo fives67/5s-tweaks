@@ -1,0 +1,15 @@
+{
+  "tweaks": [
+    {
+      "id": "5s-process-real-opti-pack",
+      "name": "5s REAL process OPTI",
+      "plainEnglish": "Hard-disables 200+ services (registry + sc.exe + stop + NULL trim). Persists after cold reboot. Do NOT run Restore services in Tutorials — that re-enables SysMain and raises process count.",
+      "category": "Processes",
+      "risk": "Advanced",
+      "requiresReboot": true,
+      "desktop": true,
+      "laptop": true,
+      "profiles": {}
+    }
+  ]
+}

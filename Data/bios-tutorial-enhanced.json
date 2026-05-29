@@ -1,0 +1,67 @@
+{
+  "phases": [
+    {
+      "title": "PHASE 0 — Before you open BIOS",
+      "steps": [
+        "Run 5s Tweaks → Scan PC → LOAD FULL OPTI → Apply → cold reboot once.",
+        "Plug laptop into charger (AC power) for BIOS + gaming.",
+        "Close all games. Note your RAM kit speed on the sticker (e.g. DDR5-5600).",
+        "Have a phone camera ready to photo BIOS screens if lost."
+      ]
+    },
+    {
+      "title": "PHASE 1 — Enter BIOS (OEM keys)",
+      "steps": [
+        "Shut down completely (not restart).",
+        "Press power → immediately tap the BIOS key repeatedly until menu appears.",
+        "Common keys: ASUS/Dell = F2 · HP = F10 or ESC→F10 · Lenovo = F1 or F2 · Acer = F2 · MSI = DEL.",
+        "If Windows loads: Settings → Recovery → Advanced startup → Restart now → Troubleshoot → UEFI Firmware Settings."
+      ]
+    },
+    {
+      "title": "PHASE 2 — Reset & load memory profile (DO THIS FIRST)",
+      "steps": [
+        "Find: Load Optimized Defaults / Load Setup Defaults → Yes.",
+        "Find: AI Tweaker / Extreme / OC / Advanced → Memory.",
+        "Enable: XMP (Intel) or EXPO (AMD) or DOCP (ASUS) → Profile 1.",
+        "Save & Exit (F10) → Yes. Let Windows boot once.",
+        "Verify: Task Manager → Performance → Memory speed matches kit (not 4800 if kit is 5600+)."
+      ]
+    },
+    {
+      "title": "PHASE 3 — Disable BIOS bloat (lower processes + heat)",
+      "steps": [
+        "DISABLE: Wake on LAN, Wake on WLAN, PXE network boot, unused SATA ports.",
+        "DISABLE: Onboard audio only if you use USB headset exclusively.",
+        "DISABLE: Intel Rapid Start, Optane (if not used), TPM attestation extras (keep TPM on for Win11).",
+        "DISABLE: Play Ready, ISCT, vPro AMT if you do not use remote management.",
+        "LAPTOP: disable USB wake from sleep for unused ports if option exists."
+      ]
+    },
+    {
+      "title": "PHASE 4 — Performance (after RAM stable)",
+      "steps": [
+        "ENABLE: Resizable BAR (Re-Size BAR) + Above 4G Decoding.",
+        "ENABLE: Turbo / Precision Boost — leave ON.",
+        "AMD: PBO → Advanced or Motherboard limits (not manual MHz first).",
+        "Intel: leave Turbo — undervolt only with a proven guide for your exact CPU gen.",
+        "Fan curve: 30% until 60°C · 70% at 75°C · 100% at 85°C (quieter + safe)."
+      ]
+    },
+    {
+      "title": "PHASE 5 — Save & verify",
+      "steps": [
+        "F10 Save & Exit.",
+        "Boot Windows → 5s Tweaks → check process count (target under 50 idle after FULL OPTI).",
+        "Run Cinebench or game 15 min — if crash: BIOS → loosen CO / raise DRAM +0.02V.",
+        "GPU: NVIDIA/AMD control panel → max performance for games."
+      ]
+    }
+  ],
+  "troubleshooting": [
+    "Black screen loop: clear CMOS (motherboard manual).",
+    "RAM not running at speed: re-seat sticks, enable EXPO/XMP again, one stick test.",
+    "High processes still: re-apply FULL OPTI, never use Restore services in 5s.",
+    "Laptop fans loud: BIOS fan curve + 5s SILENT pack on battery, FULL OPTI on AC."
+  ]
+}
